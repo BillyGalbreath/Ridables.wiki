@@ -1,7 +1,13 @@
 # Bat
 <img alt="Minecraft Bat" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/09/Bat.gif" height=100 align=right>
 
-Bats are a flying mob type. When riding a bat you can press `spacebar` to make them fly upward. Releasing `spacebar` makes them slowly fall back to the ground.
+Bats are a flying mob type.
+
+Using the WASD keys you can move the bat around in the direction you want to move it. You can adjust it's movement speed using the `speed` setting in the config.
+
+Pressing `spacebar` makes them fly upward. You can adjust the upward speed using the `vertical` setting in the config.
+
+Releasing `spacebar` makes them slowly fall back to the ground. You can adjust the falling speed using the `gravity` setting in the config.
 
 **Permissions**:
  - *`allow.ride.bat`* - Allows players to ride bats
