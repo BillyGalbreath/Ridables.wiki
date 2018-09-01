@@ -1,4 +1,3 @@
-
 # Bat
 ![Minecraft Bat](https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/09/Bat.gif)
 
@@ -16,7 +15,6 @@ Bats are a flying mob type. When riding a bat you can press `spacebar` to make t
       gravity: 0.04      # amount of gravity while not pressing spacebar
 
 
-***
 # Blaze
 ![Minecraft Blaze](https://vignette.wikia.nocookie.net/minecraft/images/9/9f/P%C5%82omyk.png/revision/latest?cb=20150814090711&path-prefix=pl)
 
@@ -38,6 +36,7 @@ Blazes are a flying mob type. When riding a blaze you can press `spacebar` to ma
         speed: 1.0       # projectile speed
         damage: 5.0      # damage per hit (1 heart = 2.0 damage)
         grief: true      # whether fireballs can damage the blocks in the world
+
 
 # Cave Spider
 
