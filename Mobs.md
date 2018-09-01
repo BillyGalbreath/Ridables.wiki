@@ -233,7 +233,10 @@ Elder guardian text...
 # Ender Dragon
 <img alt="Minecraft Ender Dragon" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0a/Ender_Dragon.gif" height=150 align=right>
 
-WARNING: This mob is an experimental mob! There are known issues with it that are being worked on!
+```diff
+- WARNING: This mob is an experimental mob!
+- There are known issues with it that are being worked on!
+```
 
 Ender dragon text...
 
