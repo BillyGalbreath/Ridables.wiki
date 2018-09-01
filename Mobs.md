@@ -1,4 +1,3 @@
-
 # Bat
 <img alt="Minecraft Bat" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/09/Bat.gif" height=100 align=right>
 
@@ -81,7 +80,7 @@ Cod fish text...
       enabled: false     # enable cod as a ridable entity
 
 # Cow
-<img alt="Minecraft Cow" src="" height=50 align=right>
+<img alt="Minecraft Cow" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/8/84/Cow.png" height=100 align=right>
 
 Cow text...
 
@@ -95,7 +94,7 @@ Cow text...
 
 
 # Creeper
-<img alt="Minecraft Creeper" src="" height=50 align=right>
+<img alt="Minecraft Creeper" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0a/Creeper.png" height=100 align=right>
 
 Creeper text...
 
@@ -109,7 +108,7 @@ Creeper text...
 
 
 # Dolphin
-<img alt="Minecraft Dolphin" src="" height=50 align=right>
+<img alt="Minecraft Dolphin" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0b/Dolphin.png" height=50 align=right>
 
 Dolphin text...
 
@@ -123,7 +122,7 @@ Dolphin text...
 
 
 # Drowned
-<img alt="Minecraft Drowned" src="" height=50 align=right>
+<img alt="Minecraft Drowned" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/5/57/Drowned.png" height=100 align=right>
 
 Drowned text...
 
@@ -137,7 +136,7 @@ Drowned text...
 
 
 # Elder Guardian
-<img alt="Minecraft Elder Guardian" src="" height=50 align=right>
+<img alt="Minecraft Elder Guardian" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/a/a4/Elder_Guardian.png/1200px-Elder_Guardian.png" height=90 align=right>
 
 Elder guardian text...
 
@@ -151,7 +150,7 @@ Elder guardian text...
 
 
 # Ender Dragon
-<img alt="Minecraft Ender Dragon" src="" height=50 align=right>
+<img alt="Minecraft Ender Dragon" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0a/Ender_Dragon.gif" height=150 align=right>
 
 WARNING: This mob is an experimental mob! There are known issues with it that are being worked on!
 
@@ -167,7 +166,7 @@ Ender dragon text...
 
 
 # Enderman
-<img alt="Minecraft Enderman" src="" height=50 align=right>
+<img alt="Minecraft Enderman" src="https://vignette.wikia.nocookie.net/minecraft/images/0/05/Enderman_normal.png/revision/latest?cb=20130724211158" height=110 align=right>
 
 Enderman text...
 
@@ -181,7 +180,7 @@ Enderman text...
 
 
 # Endermite
-<img alt="Minecraft Endermite" src="" height=50 align=right>
+<img alt="Minecraft Endermite" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/c/cf/Endermite.png" height=100 align=right>
 
 Endermite text...
 
@@ -195,7 +194,7 @@ Endermite text...
 
 
 # Evoker
-<img alt="Minecraft Evoker" src="" height=50 align=right>
+<img alt="Minecraft Evoker" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/2/28/Evoker_attacking.png" height=120 align=right>
 
 Evoker text...
 
@@ -209,7 +208,7 @@ Evoker text...
 
 
 # Ghast
-<img alt="Minecraft Ghast" src="" height=50 align=right>
+<img alt="Minecraft Ghast" src="https://vignette.wikia.nocookie.net/minecraft/images/8/89/Ghast.png/revision/latest?cb=20180523132224" height=100 align=right>
 
 Ghast text...
 
@@ -223,7 +222,7 @@ Ghast text...
 
 
 # Giant
-<img alt="Minecraft Giant" src="" height=50 align=right>
+<img alt="Minecraft Giant" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/c/c3/Zombie.png" height=200 align=right>
 
 Giant text...
 
@@ -237,7 +236,7 @@ Giant text...
 
 
 # Guardian
-<img alt="Minecraft Guardian" src="" height=50 align=right>
+<img alt="Minecraft Guardian" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/f/fd/Guardian.png/1200px-Guardian.png" height=70 align=right>
 
 Guardian text...
 
@@ -251,7 +250,7 @@ Guardian text...
 
 
 # Husk
-<img alt="Minecraft Husk" src="" height=50 align=right>
+<img alt="Minecraft Husk" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/8/8a/Husk.png" height=100 align=right>
 
 Husk text...
 
@@ -265,7 +264,7 @@ Husk text...
 
 
 # Illusioner
-<img alt="Minecraft Illusioner" src="" height=50 align=right>
+<img alt="Minecraft Illusioner" src="https://vignette.wikia.nocookie.net/minecraft-mob/images/1/10/295px-Illusioner_attacking.png/revision/latest?cb=20171005105305" height=120 align=right>
 
 Illusioner text...
 
@@ -279,7 +278,7 @@ Illusioner text...
 
 
 # Iron Golem
-<img alt="Minecraft Iron Golem" src="" height=50 align=right>
+<img alt="Minecraft Iron Golem" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0d/Iron_Golem.png" height=120 align=right>
 
 Iron golem text...
 
@@ -293,7 +292,7 @@ Iron golem text...
 
 
 # Llama
-<img alt="Minecraft Llama" src="" height=50 align=right>
+<img alt="Minecraft Llama" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/4/4a/Creamy_Llama.png" height=100 align=right>
 
 Llama text...
 
@@ -307,7 +306,7 @@ Llama text...
 
 
 # Magma Cube
-<img alt="Minecraft Magma Cube" src="" height=50 align=right>
+<img alt="Minecraft Magma Cube" src="https://vignette.wikia.nocookie.net/mineplex/images/e/ed/Magma_Cube.png/revision/latest?cb=20150521165947" height=90 align=right>
 
 Magma cube text...
 
@@ -321,7 +320,7 @@ Magma cube text...
 
 
 # Mooshroom
-<img alt="Minecraft Mooshroom" src="" height=50 align=right>
+<img alt="Minecraft Mooshroom" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/b/bb/Mooshroom.png" height=100 align=right>
 
 Mooshroom text...
 
@@ -335,7 +334,7 @@ Mooshroom text...
 
 
 # Ocelot
-<img alt="Minecraft Ocelot" src="" height=50 align=right>
+<img alt="Minecraft Ocelot" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0d/Ocelot.png" height=50 align=right>
 
 Ocelot text...
 
@@ -349,7 +348,7 @@ Ocelot text...
 
 
 # Parrot
-<img alt="Minecraft Parrot" src="" height=50 align=right>
+<img alt="Minecraft Parrot" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/d/de/Red_Parrot.png" height=70 align=right>
 
 Parrot text...
 
@@ -363,7 +362,7 @@ Parrot text...
 
 
 # Phantom
-<img alt="Minecraft Phantom" src="" height=50 align=right>
+<img alt="Minecraft Phantom" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/e/ed/Phantom.gif" height=100 align=right>
 
 Phantom text...
 
@@ -377,7 +376,7 @@ Phantom text...
 
 
 # Pig
-<img alt="Minecraft Pig" src="" height=50 align=right>
+<img alt="Minecraft Pig" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/3/30/Pig.png" height=75 align=right>
 
 Pig text...
 
@@ -391,7 +390,7 @@ Pig text...
 
 
 # Polar Bear
-<img alt="Minecraft Polar Bear" src="" height=50 align=right>
+<img alt="Minecraft Polar Bear" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/7/78/Polar_Bear.png/280px-Polar_Bear.png?version=14e1930c8cef3a215dc6c075c103a94c" height=100 align=right>
 
 Polar bear text...
 
@@ -405,7 +404,7 @@ Polar bear text...
 
 
 # Pufferfish
-<img alt="Minecraft Pufferfish" src="" height=50 align=right>
+<img alt="Minecraft Pufferfish" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_pl_gamepedia/thumb/d/d6/Rozdymka_%28mob%29_ma%C5%82a.png/120px-Rozdymka_%28mob%29_ma%C5%82a.png?version=9a14898a8cc2ec64817dc1e7a55337ee" height=80 align=right>
 
 Pufferfish text...
 
@@ -419,7 +418,7 @@ Pufferfish text...
 
 
 # Rabbit
-<img alt="Minecraft Rabbit" src="" height=50 align=right>
+<img alt="Minecraft Rabbit" src="https://vignette.wikia.nocookie.net/minecraft/images/f/fd/Rabbit.png/revision/latest?cb=20140703051355" height=80 align=right>
 
 Rabbit text...
 
@@ -433,7 +432,7 @@ Rabbit text...
 
 
 # Salmon
-<img alt="Minecraft Salmon" src="" height=50 align=right>
+<img alt="Minecraft Salmon" src="https://vignette.wikia.nocookie.net/minecraft/images/7/75/Salmon_fish.png/revision/latest?cb=20180222214756" height=70 align=right>
 
 Salmon text...
 
@@ -447,7 +446,7 @@ Salmon text...
 
 
 # Sheep
-<img alt="Minecraft Sheep" src="" height=50 align=right>
+<img alt="Minecraft Sheep" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/6/69/White_Sheep.png/160px-White_Sheep.png?version=607415fa8980cce85c7a1165022314fd" height=100 align=right>
 
 Sheep text...
 
@@ -461,7 +460,7 @@ Sheep text...
 
 
 # Shulker
-<img alt="Minecraft Shulker" src="" height=50 align=right>
+<img alt="Minecraft Shulker" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/0/06/Shulker.png/150px-Shulker.png?version=5c80c38e6cb30bfc1d2894dbf06c3b97" height=100 align=right>
 
 Shulker text...
 
@@ -475,7 +474,7 @@ Shulker text...
 
 
 # Silverfish
-<img alt="Minecraft Silverfish" src="" height=50 align=right>
+<img alt="Minecraft Silverfish" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/b/b9/Silverfish.png" height=50 align=right>
 
 Silverfish text...
 
@@ -489,7 +488,7 @@ Silverfish text...
 
 
 # Skeleton
-<img alt="Minecraft Skeleton" src="" height=50 align=right>
+<img alt="Minecraft Skeleton" src="https://vignette.wikia.nocookie.net/minecraft/images/2/23/Skeleton.png/revision/latest?cb=20130120052248" height=100 align=right>
 
 Skeleton text...
 
@@ -503,7 +502,7 @@ Skeleton text...
 
 
 # Skeleton horse
-<img alt="Minecraft Skeleton Horse" src="" height=50 align=right>
+<img alt="Minecraft Skeleton Horse" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/d/de/Skeleton_Horse.png/200px-Skeleton_Horse.png?version=2de04dfea189102e515f7e0e22131f1e" height=110 align=right>
 
 Skeleton horse text...
 
@@ -517,7 +516,7 @@ Skeleton horse text...
 
 
 # Slime
-<img alt="Minecraft Slime" src="" height=50 align=right>
+<img alt="Minecraft Slime" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/3/38/Slime.png" height=90 align=right>
 
 Slime text...
 
@@ -531,7 +530,7 @@ Slime text...
 
 
 # Snow Golem
-<img alt="Minecraft Snow Golem" src="" height=50 align=right>
+<img alt="Minecraft Snow Golem" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/c/c2/Snow_Golem.png" height=100 align=right>
 
 Snow golem text...
 
@@ -545,7 +544,7 @@ Snow golem text...
 
 
 # Spider
-<img alt="Minecraft Spider" src="" height=50 align=right>
+<img alt="Minecraft Spider" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/8/84/Spider.png" height=90 align=right>
 
 Spider text...
 
@@ -559,7 +558,7 @@ Spider text...
 
 
 # Stray
-<img alt="Minecraft Stray" src="" height=50 align=right>
+<img alt="Minecraft Stray" src="https://vignette.wikia.nocookie.net/minecraft/images/b/b6/Straypng.png/revision/latest?cb=20160526041916" height=120 align=right>
 
 Stray text...
 
@@ -573,7 +572,7 @@ Stray text...
 
 
 # Tropical Fish
-<img alt="Minecraft Tropical Fish" src="" height=50 align=right>
+<img alt="Minecraft Tropical Fish" src="https://vignette.wikia.nocookie.net/minecraft/images/3/38/Tropical_Fish_2.png/revision/latest?cb=20180309221346" height=60 align=right>
 
 Tropical fish text...
 
@@ -587,7 +586,7 @@ Tropical fish text...
 
 
 # Turtle
-<img alt="Minecraft Turtle" src="" height=50 align=right>
+<img alt="Minecraft Turtle" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/e/e9/Turtle.png" height=70 align=right>
 
 Turtle text...
 
@@ -601,7 +600,7 @@ Turtle text...
 
 
 # Villager
-<img alt="Minecraft Villager" src="" height=50 align=right>
+<img alt="Minecraft Villager" src="https://media.forgecdn.net/avatars/86/315/636207926016331872.png" height=100 align=right>
 
 Villager text...
 
@@ -615,7 +614,7 @@ Villager text...
 
 
 # Vindicator
-<img alt="Minecraft Vindicator" src="" height=50 align=right>
+<img alt="Minecraft Vindicator" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/c/c6/Vindicator_attacking.png" height=100 align=right>
 
 Vindicator text...
 
@@ -629,7 +628,7 @@ Vindicator text...
 
 
 # Witch
-<img alt="Minecraft Witch" src="" height=50 align=right>
+<img alt="Minecraft Witch" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/e/e6/Witch.png" height=120 align=right>
 
 Witch text...
 
@@ -643,7 +642,7 @@ Witch text...
 
 
 # Wither
-<img alt="Minecraft Wither" src="" height=50 align=right>
+<img alt="Minecraft Wither" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/a/aa/Wither.png/250px-Wither.png?version=26ab686c525cc408d78196b088e7048f" height=150 align=right>
 
 Wither text...
 
@@ -657,7 +656,7 @@ Wither text...
 
 
 # Wither Skeleton
-<img alt="Minecraft Wither Skeleton" src="" height=50 align=right>
+<img alt="Minecraft Wither Skeleton" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/c/cd/Wither_Skeleton.png" height=130 align=right>
 
 Wither skeleton text...
 
@@ -671,7 +670,7 @@ Wither skeleton text...
 
 
 # Wolf
-<img alt="Minecraft Wolf" src="" height=50 align=right>
+<img alt="Minecraft Wolf" src="https://vignette.wikia.nocookie.net/minecraft/images/6/6e/200px-Wolf_%28Wild%29.png/revision/latest?cb=20160502022936" height=70 align=right>
 
 Wolf text...
 
@@ -685,7 +684,7 @@ Wolf text...
 
 
 # Zombie
-<img alt="Minecraft Zombie" src="" height=50 align=right>
+<img alt="Minecraft Zombie" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/c/c3/Zombie.png/163px-Zombie.png?version=1eb9bfbd8bddda1c139e2bf614ee6a97" height=100 align=right>
 
 Zombie text...
 
@@ -699,7 +698,7 @@ Zombie text...
 
 
 # Zombie Horse
-<img alt="Minecraft Zombie Horse" src="" height=50 align=right>
+<img alt="Minecraft Zombie Horse" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/b/b0/Zombie_Horse.png/200px-Zombie_Horse.png?version=790856e23625da8ae752f98767b3b110" height=110 align=right>
 
 Zombie horse text...
 
@@ -713,7 +712,7 @@ Zombie horse text...
 
 
 # Zombie Pigman
-<img alt="Minecraft Zombie Pigman" src="" height=50 align=right>
+<img alt="Minecraft Zombie Pigman" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/09/Zombie_Pigman.png" height=100 align=right>
 
 Zombie pigman text...
 
@@ -727,7 +726,7 @@ Zombie pigman text...
 
 
 # Zombie Villager
-<img alt="Minecraft Zombie Villager" src="" height=50 align=right>
+<img alt="Minecraft Zombie Villager" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/2/26/Zombie_Priest.png/160px-Zombie_Priest.png?version=160235df67645bc9f754b608d3c07008" height=100 align=right>
 
 Zombie villager text...
 
