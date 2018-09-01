@@ -4,7 +4,18 @@ Ridables allows you to ride mobs with full WASD controls. Some mobs even have sp
 
 ***
 
-**General controls are as follows**:
+# Installation
+Download and put the `Ridables.jar` file into your plugins folder and restart your server.
+
+After the server has restarted a `config.yml` will be generated. Use this file to enable any mobs you wish to be ridable, along with any other setting changes you prefer.
+
+By default all mobs are disabled, and only OP users have permissions.
+
+After your changes are made, restart your server for changes to take effect.
+
+There is a `/ridables reload` command, but to enable/disable mobs **requires** a full server restart.
+
+# Movement/Controls:
 
 ![Keyboard/Mouse Keybinds](https://github.com/BillyGalbreath/Ridables/blob/master/img/keyboard.png?raw=true)
 
