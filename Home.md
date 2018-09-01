@@ -19,22 +19,18 @@ Ridables allows you to ride mobs with full WASD controls. Some mobs even have sp
 
 | | | |
 | --- | --- | --- |
-| [Bat](Mobs#bat) | [Illusioner](Mobs#illusioner) | [Slime](Mobs#slime) |
-| [Blaze](Mobs#blaze) | [Iron Golem](Mobs#iron-golem) | [Snow Golem](Mobs#snow-golem) |
-| [Cave Spider](Mobs#cave-spider) | [Llama](Mobs#llama) | [Spider](Mobs#spider) |
-| [Chicken](Mobs#chicken) | [Magma Cube](Mobs#magma-cube) | [~~Squid~~](Mobs#squid) |
-| [Cod Fish](Mobs#cod-fish) | [Mooshroom](Mobs#mooshroom) | [Stray](Mobs#stray) |
-| [Cow](Mobs#cow) | [Ocelot](Mobs#ocelot) | [Tropical Fish](Mobs#tropical-fish) |
-| [Creeper](Mobs#creeper) | [Parrot](Mobs#parrot) | [Turtle](Mobs#turtle) |
-| [Dolphin](Mobs#dolphin) | [Phantom](Mobs#phantom) | [~~Vex~~](Mobs#vex) |
-| [Drowned](Mobs#drowned) | [Pig](Mobs#pig) | [Villager](Mobs#villager) |
-| [Elder Guardian](Mobs#elder-guardian) | [Polar Bear](Mobs#polar-bear) | [Vindicator](Mobs#vindicator) |
-| [Ender Dragon](Mobs#ender-dragon) | [Pufferfish](Mobs#pufferfish) | [Witch](Mobs#witch) |
-| [Enderman](Mobs#enderman) | [Rabbit](Mobs#rabbit) | [Wither](Mobs#wither) |
-| [Endermite](Mobs#endermite) | [Salmon](Mobs#salmon) | [Wither Skeleton](Mobs#wither-skeleton) |
-| [Evoker](Mobs#evoker) | [Sheep](Mobs#sheep) | [Wolf](Mobs#wolf) |
-| [Ghast](Mobs#ghast) | [Shulker](Mobs#shulker) | [Zombie](Mobs#combie) |
-| [Giant](Mobs#giant) | [Silverfish](Mobs#silverfish) | [Zombie Horse](Mobs#zombie-horse) |
-| [Guardian](Mobs#guardian) | [Skeleton](Mobs#skeleton) | [Zombie Pigman](Mobs#zombie-pigman) |
-| [Husk](Mobs#husk) | [Skeleton Horse](Mobs#skeleton-shorse) | [Zombie Villager](Mobs#zombie-villager) |
+| [Bat](Mobs#bat)                       | [Ghast](Mobs#ghast)           | [Pufferfish](Mobs#pufferfish)         | [Turtle](Mobs#turtle)                   |
+| [Blaze](Mobs#blaze)                   | [Giant](Mobs#giant)           | [Rabbit](Mobs#rabbit)                 | [Vex](Mobs#vex)                         |
+| [Cave Spider](Mobs#cave-spider)       | [Guardian](Mobs#guardian)     | [Salmon](Mobs#salmon)                 | [Villager](Mobs#villager)               |
+| [Chicken](Mobs#chicken)               | [Husk](Mobs#husk)             | [Sheep](Mobs#sheep)                   | [Vindicator](Mobs#vindicator)           |
+| [Cod Fish](Mobs#cod-fish)             | [Illusioner](Mobs#illusioner) | [Shulker](Mobs#shulker)               | [Witch](Mobs#witch)                     |
+| [Cow](Mobs#cow)                       | [Iron Golem](Mobs#iron-golem) | [Silverfish](Mobs#silverfish)         | [Wither](Mobs#wither)                   |
+| [Creeper](Mobs#creeper)               | [Llama](Mobs#llama)           | [Skeleton](Mobs#skeleton)             | [Wither Skeleton](Mobs#wither-skeleton) |
+| [Dolphin](Mobs#dolphin)               | [Magma Cube](Mobs#magma-cube) | [Skeleton Horse](Mobs#skeleton-horse) | [Wolf](Mobs#wolf)                       |
+| [Drowned](Mobs#drowned)               | [Mooshroom](Mobs#mooshroom)   | [Slime](Mobs#slime)                   | [Zombie](Mobs#zombie)                   |
+| [Elder Guardian](Mobs#elder-guardian) | [Ocelot](Mobs#ocelot)         | [Snow Golem](Mobs#snow-golem)         | [Zombie Horse](Mobs#zombie-horse)       |
+| [Ender Dragon](Mobs#ender-dragon)     | [Parrot](Mobs#parrot)         | [Spider](Mobs#spider)                 | [Zombie Pigman](Mobs#zombie-pigman)     |
+| [Enderman](Mobs#enderman)             | [Phantom](Mobs#phantom)       | [Squid](Mobs#squid)                   | [Zombie Villager](Mobs#zombie-villager) |
+| [Endermite](Mobs#endermite)           | [Pig](Mobs#pig)               | [Stray](Mobs#stray)                   |                                         |
+| [Evoker](Mobs#evoker)                 | [Polar Bear](Mobs#polar-bear) | [Tropical Fish](Mobs#tropical-fish)   |                                         |
 </p>
