@@ -3,7 +3,7 @@
 
 Bats are a flying mob type.
 
-Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move it. You can adjust it's movement speed using the `speed` setting in the config.
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
 
 Pressing `spacebar` makes them fly upward. You can adjust the upward speed using the `vertical` setting in the config.
 
@@ -26,7 +26,7 @@ Releasing `spacebar` makes them slowly fall back to the ground. You can adjust t
 
 Blazes are a flying mob type.
 
-Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move it. You can adjust it's movement speed using the `speed` setting in the config.
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
 
 Pressing `spacebar` makes them fly upward. You can adjust the upward speed using the `vertical` setting in the config.
 
