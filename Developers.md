@@ -1,5 +1,3 @@
-# Developers
-
 # Maven
 *todo*
 
