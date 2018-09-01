@@ -145,7 +145,9 @@ Pressing the `spacebar` key **while in motion** will cause them to jump if they 
 
 Pressing the `spacebar` key **while not in motion** will cause them to ignite their fuse. Use the `explosion.damage` setting in the config to control how much damage their explosion deals to nearby entities. Use the `explosion.grief` setting in the config to control whether their explosion will cause block damage or not.
 
-If `explosion.damage` is set above `0.0` the damage will also be dealt to the player riding it.
+If `explosion.damage` is set above `0.0` the damage will be applied to all nearby entities, including the player riding it. This value may override other damage modifiers from vanilla and/or other plugins.
+
+If `explosion.damage` is set below `0.0` the normal amount of vanilla explosion damage will be dealt.
 
 **Permissions**:
  - *`allow.ride.creeper`* - Allows players to ride creepers
