@@ -22,7 +22,7 @@ There is a `/ridables reload` command, but to enable/disable mobs **requires** a
 * Spacebar - jump (or special action on some mobs)
 * Mouse Click - special action
 
-To get on a mob (to ride it) simply right click the mob.
+To get on a mob (to ride it) simply right click the mob. May need a saddle in hand if configured for that.
 
 
 # Select a Mob to learn more details about it
