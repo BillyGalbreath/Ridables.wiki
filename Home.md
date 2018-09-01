@@ -1,4 +1,4 @@
-#Welcome to the Ridables wiki!
+# Welcome to the Ridables wiki!
 
 Ridables allows you to ride mobs with full WASD controls. Some mobs even have special abilities you can use, such as ghasts shooting fireballs, creepers exploding, evokers casting spells, and many others.
 
