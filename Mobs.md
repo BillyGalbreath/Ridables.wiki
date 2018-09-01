@@ -15,6 +15,9 @@ Bats are a flying mob type. When riding a bat you can press `spacebar` to make t
       vertical: 1.0      # vertical boost when pressing spacebar
       gravity: 0.04      # amount of gravity while not pressing spacebar
 
+
+
+
 # Blaze
 ![Minecraft Blaze](https://vignette.wikia.nocookie.net/minecraft/images/9/9f/P%C5%82omyk.png/revision/latest?cb=20150814090711&path-prefix=pl)
 
