@@ -16,8 +16,8 @@ Ridables allows you to ride mobs with full WASD controls. Some mobs even have sp
 
 **Select a Mob to learn more details about it**
 
-| | | |
-| --- | --- | --- |
+| | | | |
+| --- | --- | --- | --- |
 | [Bat](Mobs#bat)                       | [Ghast](Mobs#ghast)           | [Pufferfish](Mobs#pufferfish)         | [Turtle](Mobs#turtle)                   |
 | [Blaze](Mobs#blaze)                   | [Giant](Mobs#giant)           | [Rabbit](Mobs#rabbit)                 | [Vex](Mobs#vex)                         |
 | [Cave Spider](Mobs#cave-spider)       | [Guardian](Mobs#guardian)     | [Salmon](Mobs#salmon)                 | [Villager](Mobs#villager)               |
