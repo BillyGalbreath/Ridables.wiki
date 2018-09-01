@@ -12,6 +12,8 @@ Ridables allows you to ride mobs with full WASD controls. Some mobs even have sp
 * Spacebar - jump (or special action on some mobs)
 * Mouse Click - special action
 
+To get on a mob (to ride it) simply right click the mob.
+
 ***
 
 **Select a Mob to learn more details about it**
