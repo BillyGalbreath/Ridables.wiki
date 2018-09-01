@@ -15,7 +15,7 @@ Ridables allows you to ride mobs with full WASD controls. Some mobs even have sp
 
 | | | |
 | --- | --- | --- |
-| Bat                | Illusioner        | Slime              |
+| [Bat](Mobs#bat)                | Illusioner        | Slime              |
 | Blaze              | Iron Golem        | Snow Golem         |
 | Cave Spider        | Llama             | Spider             |
 | Chicken            | Magma Cube        | ~~Squid~~          |
