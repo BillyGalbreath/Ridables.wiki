@@ -15,6 +15,7 @@ Ridables allows you to ride mobs with full WASD controls. Some mobs even have sp
 ***
 
 **Select a Mob to learn more details about it**
+<p align="center">
 
 | | | |
 | --- | --- | --- |
@@ -36,3 +37,4 @@ Ridables allows you to ride mobs with full WASD controls. Some mobs even have sp
 | [Giant](Mobs#giant) | [Silverfish](Mobs#silverfish) | [Zombie Horse](Mobs#zombie-horse) |
 | [Guardian](Mobs#guardian) | [Skeleton](Mobs#skeleton) | [Zombie Pigman](Mobs#zombie-pigman) |
 | [Husk](Mobs#husk) | [Skeleton Horse](Mobs#skeleton-shorse) | [Zombie Villager](Mobs#zombie-villager) |
+</p>
