@@ -15,7 +15,6 @@ Ridables allows you to ride mobs with full WASD controls. Some mobs even have sp
 ***
 
 **Select a Mob to learn more details about it**
-<p align="center">
 
 | | | |
 | --- | --- | --- |
@@ -33,4 +32,3 @@ Ridables allows you to ride mobs with full WASD controls. Some mobs even have sp
 | [Enderman](Mobs#enderman)             | [Phantom](Mobs#phantom)       | [Squid](Mobs#squid)                   | [Zombie Villager](Mobs#zombie-villager) |
 | [Endermite](Mobs#endermite)           | [Pig](Mobs#pig)               | [Stray](Mobs#stray)                   |                                         |
 | [Evoker](Mobs#evoker)                 | [Polar Bear](Mobs#polar-bear) | [Tropical Fish](Mobs#tropical-fish)   |                                         |
-</p>
