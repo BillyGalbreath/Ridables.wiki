@@ -5,6 +5,9 @@ Ridables allows you to ride mobs with full WASD controls. Some mobs even have sp
 ***
 
 **General controls are as follows**:
+
+![Keyboard/Mouse Keybinds](https://github.com/BillyGalbreath/Ridables/blob/master/img/keyboard.png?raw=true)
+
 * WASD - movement keys (forward, strafe left, strafe right, backwards)
 * Spacebar - jump (or special action on some mobs)
 * Mouse Click - special action
