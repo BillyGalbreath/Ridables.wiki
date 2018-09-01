@@ -4,7 +4,7 @@ Ridables allows you to ride mobs with full WASD controls. Some mobs even have sp
 
 
 # Installation
-Download and put the `Ridables.jar` file into your plugins folder and restart your server.
+[Download](https://www.spigotmc.org/resources/58985/) and put the `Ridables.jar` file into your plugins folder and restart your server.
 
 After the server has restarted a `config.yml` will be generated. Use this file to enable any mobs you wish to be ridable, along with any other setting changes you prefer.
 
