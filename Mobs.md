@@ -557,6 +557,14 @@ Spider text...
       enabled: false     # enable spider as a ridable entity
 
 
+# Squid
+<img alt="Minecraft Squid" src="https://vignette.wikia.nocookie.net/minecraft/images/8/81/Squid.png/revision/latest?cb=20180521092035" height=120 align=right>
+
+Squid is not yet implemented into the plugin.
+
+It will be added in a future update.
+
+
 # Stray
 <img alt="Minecraft Stray" src="https://vignette.wikia.nocookie.net/minecraft/images/b/b6/Straypng.png/revision/latest?cb=20160526041916" height=120 align=right>
 
@@ -597,6 +605,14 @@ Turtle text...
 
     turtles:
       enabled: false     # enable turtles as a ridable entity
+
+
+# Vex
+<img alt="Minecraft Vex" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/b/bc/Vex.png/250px-Vex.png?version=6e91eb682d7d8c6fc630b3ce207b1734" height=70 align=right>
+
+Vex is not yet implemented into the plugin.
+
+It will be added in a future update.
 
 
 # Villager
