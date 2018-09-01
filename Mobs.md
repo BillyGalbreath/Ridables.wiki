@@ -698,7 +698,7 @@ Zombie text...
 
 
 # Zombie Horse
-<img alt="Minecraft Zombie Horse" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/b/b0/Zombie_Horse.png/200px-Zombie_Horse.png?version=790856e23625da8ae752f98767b3b110" height=110 align=right>
+<img alt="Minecraft Zombie Horse" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/b/b0/Zombie_Horse.png/200px-Zombie_Horse.png" height=110 align=right>
 
 Zombie horse text...
 
