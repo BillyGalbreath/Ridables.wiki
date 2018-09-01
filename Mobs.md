@@ -55,7 +55,13 @@ Using the mouse to `left click` or `right click` will cause the blaze to shoot a
 # Cave Spider
 <img alt="Minecraft Cod Fish" src="https://lh3.googleusercontent.com/qy_oUG6JhHiWVvMErRyCgvK79HplUOykP-MHe9LBOX9daVRTdgTw_jX4wft7BBZ91Oe_D7WyJAxL22uPh11BAw=s80" height=80 align=right>
 
-Cave spider text...
+Cave spiders are a wall climbing mob type.
+
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
+
+To climb walls, use the `W` key to keep moving forward into the wall. Releasing the `W` key will make the spider fall at full speed of gravity (can cause damage/death if falling from a large height). This can be enabled/disabled in the config using the `climb-walls` setting. You can also adjust the speed of how fast it climbs upward using the `climb-speed` setting in the config.
+
+Pressing the `spacebar` key will cause them to jump if they are on the ground. You can adjust how high they can jump using the `jump-power` setting in the config, just be careful not to set it too high or they will take fall damage each time they come back down from jumping.
 
 **Permissions**:
  - *`allow.ride.cave_spider`* - Allows players to ride cave spiders
@@ -64,12 +70,22 @@ Cave spider text...
 
     cave-spider:
       enabled: false     # enable cave spider as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      climb-walls: true  # enable climbing walls
+      climb-speed: 1.0   # speed of vertical climb
 
 
 # Chicken
 <img alt="Minecraft Chicken" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/a/a3/Chicken.png" height=70 align=right>
 
-Chicken text...
+Chickens are a floating mob type.
+
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
+
+Pressing the `spacebar` key will make it jump. You can adjust it's jump height using the `jump-power` setting in the config.
+
+Chickens will not take fall damage, as they will always float down towards the ground slowly regardless of height.
 
 **Permissions**:
  - *`allow.ride.chicken`* - Allows players to ride chickens
@@ -78,12 +94,16 @@ Chicken text...
 
     chicken:
       enabled: false     # enable chicken as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Cod Fish
 <img alt="Minecraft Cod Fish" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/4/41/Cod.png" height=50 align=right>
 
-Cod fish text...
+Cod fish is a water type mob.
+
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
 
 **Permissions**:
  - *`allow.ride.cod`* - Allows players to ride cod fish
@@ -92,11 +112,16 @@ Cod fish text...
 
     cod:
       enabled: false     # enable cod as a ridable entity
+      speed: 1.0         # riding speed modifier
 
 # Cow
 <img alt="Minecraft Cow" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/8/84/Cow.png" height=100 align=right>
 
-Cow text...
+Cows are a normal mob type.
+
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
+
+Pressing the `spacebar` key will cause them to jump if they are on the ground. You can adjust how high they can jump using the `jump-power` setting in the config, just be careful not to set it too high or they will take fall damage each time they come back down from jumping.
 
 **Permissions**:
  - *`allow.ride.cow`* - Allows players to ride cows
@@ -105,34 +130,74 @@ Cow text...
 
     cow:
       enabled: false     # enable cow as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Creeper
 <img alt="Minecraft Creeper" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0a/Creeper.png" height=100 align=right>
 
-Creeper text...
+Creepers are a special mob type.
+
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
+
+Pressing the `spacebar` key **while in motion** will cause them to jump if they are on the ground. You can adjust how high they can jump using the `jump-power` setting in the config, just be careful not to set it too high or they will take fall damage each time they come back down from jumping.
+
+Pressing the `spacebar` key **while not in motion** will cause them to ignite their fuse. Use the `explosion.damage` setting in the config to control how much damage their explosion deals to nearby entities. Use the `explosion.grief` setting in the config to control whether their explosion will cause block damage or not.
+
+If `explosion.damage` is set above `0.0` the damage will also be dealt to the player riding it.
 
 **Permissions**:
  - *`allow.ride.creeper`* - Allows players to ride creepers
+ - *`allow.special.creeper`* - Allows players to ignite creepers
 
 **Configuration**:
 
     creepers:
       enabled: false     # enable creeper as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      explosion:
+        damage: 5.0      # damage per hit (1 heart = 2.0 damage) set to negative value to let vanilla handle the damage modifier
+        grief: true      # whether ghast fireballs can damage the blocks in the world
 
 
 # Dolphin
 <img alt="Minecraft Dolphin" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0b/Dolphin.png" height=50 align=right>
 
-Dolphin text...
+Dolphins are a special water mob type.
+
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
+
+Pressing the `spacebar` key will activate it's special ability, which is set in the config with the `spacebar` setting.
+
+If the `spacebar` setting is set to `shoot` then the dolphin will spit as it's special action. You can control how long the player must wait between spit attempts with the `shoot.cooldown` setting. You can control the speed of the spit with the `shoot.speed` setting. You can control how much damage the spit deals to entities it hits with the `shoot.damage` setting.
+
+If the `spacebar` setting is set to `dash` then the dolphin will have a short boost in speed as it's special action. You can control how long players must wait between dash attempts with the `dash.cooldown` setting. You can control how much extra speed during dashing with the `dash.boost` setting. You can control how long the dash ability lasts each time it's activated with the `dash.duration` setting.
+
+While riding a dolphin players can make them jump out of the water. Dolphins will **not** try to locate treasure while a player is riding them.
 
 **Permissions**:
  - *`allow.ride.dolphin`* - Allows players to ride dolphins
+ - *`allow.shoot.dolphin`* - Allows players to make dolphins spit (when in shoot mode)
+ - *`allow.special.dolphin`* - Allows players to make dolphins dash (when in dash mode)
 
 **Configuration**:
 
     dolphin:
       enabled: false     # enable dolphin as a ridable entity
+      speed: 1.0         # riding speed modifier
+      bounce: true       # enable small up/down bouncing motion when still
+      bubbles: true      # enable bubble trail when in motion
+      spacebar: "shoot"  # valid options are "shoot" or "dash"
+      shoot:
+        cooldown: 10     # ticks to wait between shooting
+        speed: 1.0       # projectile speed
+        damage: 2.0      # damage per hit (1 heart = 2.0 damage)
+      dash:
+        cooldown: 100    # ticks to wait between dashing
+        boost: 1.5       # riding speed multiplier boost
+        duration: 20     # ticks boost lasts for with each spacebar press
 
 
 # Drowned
