@@ -1,5 +1,6 @@
+
 # Bat
-![Minecraft Bat](https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/09/Bat.gif)
+![Minecraft Bat](https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/09/Bat.gif =x100)
 
 Bats are a flying mob type. When riding a bat you can press `spacebar` to make them fly upward. Releasing `spacebar` makes them slowly fall back to the ground.
 
@@ -16,7 +17,7 @@ Bats are a flying mob type. When riding a bat you can press `spacebar` to make t
 
 
 # Blaze
-![Minecraft Blaze](https://vignette.wikia.nocookie.net/minecraft/images/9/9f/P%C5%82omyk.png/revision/latest?cb=20150814090711&path-prefix=pl)
+![Minecraft Blaze](https://vignette.wikia.nocookie.net/minecraft/images/9/9f/P%C5%82omyk.png/revision/latest?cb=20150814090711&path-prefix=pl =x100)
 
 Blazes are a flying mob type. When riding a blaze you can press `spacebar` to make them fly upward. Releasing `spacebar` makes them slowly fall back to the ground. Clicking either `left click` or `right click` with the mouse will cause the blaze to shoot a fireball in the direction you are looking.
 
@@ -39,12 +40,15 @@ Blazes are a flying mob type. When riding a blaze you can press `spacebar` to ma
 
 
 # Cave Spider
+![Minecraft Cave Spider](https://lh3.googleusercontent.com/qy_oUG6JhHiWVvMErRyCgvK79HplUOykP-MHe9LBOX9daVRTdgTw_jX4wft7BBZ91Oe_D7WyJAxL22uPh11BAw=s400 =x100)
 
 
 # Chicken
+![Minecraft Chicken](https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/a/a3/Chicken.png =x100)
 
 
 # Cod
+![Minecraft Cod Fish](https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/4/41/Cod.png =x100)
 
 
 # Cow
