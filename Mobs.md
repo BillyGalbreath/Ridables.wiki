@@ -1,6 +1,6 @@
 
 # Bat
-![Minecraft Bat](https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/09/Bat.gif | width=100)
+<img src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/09/Bat.gif" width=100>
 
 Bats are a flying mob type. When riding a bat you can press `spacebar` to make them fly upward. Releasing `spacebar` makes them slowly fall back to the ground.
 
