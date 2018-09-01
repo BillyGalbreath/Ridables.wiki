@@ -2,6 +2,8 @@
 
 ### **Home**
   * [Home](Home)
+    - [Installation](Home#installation)
+    - [Movement/Controls](Home#movementcontrols)
   * [FAQ](FAQ)
   * [Spigot Resource](https://www.spigotmc.org/resources/58985/)
 
