@@ -16,7 +16,7 @@ Bats are a flying mob type. When riding a bat you can press `spacebar` to make t
 
 
 # Blaze
-<img alt="Minecraft Blaze" src="https://vignette.wikia.nocookie.net/minecraft/images/9/9f/P%C5%82omyk.png/revision/latest?cb=20150814090711&path-prefix=pl" height=100 align=right>
+<img alt="Minecraft Blaze" src="https://vignette.wikia.nocookie.net/minecraft/images/f/f2/Blaze_%28Icon%29.png/revision/latest?cb=20120816212913" height=110 align=right>
 
 Blazes are a flying mob type. When riding a blaze you can press `spacebar` to make them fly upward. Releasing `spacebar` makes them slowly fall back to the ground. Clicking either `left click` or `right click` with the mouse will cause the blaze to shoot a fireball in the direction you are looking.
 
