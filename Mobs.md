@@ -1,10 +1,11 @@
 
 # Bat
 ![Minecraft Bat](https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/09/Bat.gif)
+
 Bats are a flying mob type. When riding a bat you can press `spacebar` to make them fly upward. Releasing `spacebar` makes them slowly fall back to the ground.
 
 **Permissions**:
- - *allow.ride.bat* - Allows players to ride bats
+ - *`allow.ride.bat`* - Allows players to ride bats
 
 **Configuration**:
 
@@ -15,11 +16,13 @@ Bats are a flying mob type. When riding a bat you can press `spacebar` to make t
       gravity: 0.04      # amount of gravity while not pressing spacebar
 
 # Blaze
-Blazes are a flying mob type. When riding a blaze you can press `spacebar` to make them fly upward. Releasing `spacebar` makes them slowly fall back to the ground. Clicking either `left` or `right` `mouse buttons` will cause the blaze to shoot a fireball in the direction you are looking.
+![Minecraft Blaze](https://vignette.wikia.nocookie.net/minecraft/images/9/9f/P%C5%82omyk.png/revision/latest?cb=20150814090711&path-prefix=pl)
+
+Blazes are a flying mob type. When riding a blaze you can press `spacebar` to make them fly upward. Releasing `spacebar` makes them slowly fall back to the ground. Clicking either `left click` or `right click` with the mouse will cause the blaze to shoot a fireball in the direction you are looking.
 
 **Permissions**:
-- *allow.ride.blaze* - Allows players to ride blazes
-- *allow.shoot.blaze* - Allows players to use mouse clicks to make blazes shoot fireballs
+- *`allow.ride.blaze`* - Allows players to ride blazes
+- *`allow.shoot.blaze`* - Allows players to use mouse clicks to make blazes shoot fireballs
 
 **Configuration**:
 
