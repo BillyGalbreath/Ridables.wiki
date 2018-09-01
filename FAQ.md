@@ -1,1 +1,2 @@
-*todo*
+**How do I ride a mob?**
+  * Riding a mob is as easy as right clicking it. Only mobs that are enabled in `config.yml` are ridable. If the setting `require-saddle` is set to true in the config then the player **must** hold a saddle in hand (main hand or offhand) when right clicking a mob to ride it.
