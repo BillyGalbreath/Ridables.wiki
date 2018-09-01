@@ -1,6 +1,6 @@
 
 # Bat
-<img alt="Minecraft Bat" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/09/Bat.gif" height=100>
+<img alt="Minecraft Bat" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/09/Bat.gif" height=100 align=right>
 
 Bats are a flying mob type. When riding a bat you can press `spacebar` to make them fly upward. Releasing `spacebar` makes them slowly fall back to the ground.
 
@@ -17,7 +17,7 @@ Bats are a flying mob type. When riding a bat you can press `spacebar` to make t
 
 
 # Blaze
-<img alt="Minecraft Blaze" src="https://vignette.wikia.nocookie.net/minecraft/images/9/9f/P%C5%82omyk.png/revision/latest?cb=20150814090711&path-prefix=pl" height=100>
+<img alt="Minecraft Blaze" src="https://vignette.wikia.nocookie.net/minecraft/images/9/9f/P%C5%82omyk.png/revision/latest?cb=20150814090711&path-prefix=pl" height=100 align=right>
 
 Blazes are a flying mob type. When riding a blaze you can press `spacebar` to make them fly upward. Releasing `spacebar` makes them slowly fall back to the ground. Clicking either `left click` or `right click` with the mouse will cause the blaze to shoot a fireball in the direction you are looking.
 
@@ -40,15 +40,15 @@ Blazes are a flying mob type. When riding a blaze you can press `spacebar` to ma
 
 
 # Cave Spider
-<img alt="Minecraft Cod Fish" src="https://lh3.googleusercontent.com/qy_oUG6JhHiWVvMErRyCgvK79HplUOykP-MHe9LBOX9daVRTdgTw_jX4wft7BBZ91Oe_D7WyJAxL22uPh11BAw=s100" height=100>
+<img alt="Minecraft Cod Fish" src="https://lh3.googleusercontent.com/qy_oUG6JhHiWVvMErRyCgvK79HplUOykP-MHe9LBOX9daVRTdgTw_jX4wft7BBZ91Oe_D7WyJAxL22uPh11BAw=s80" height=80 align=right>
 
 
 # Chicken
-<img alt="Minecraft Chicken" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/a/a3/Chicken.png" height=100>
+<img alt="Minecraft Chicken" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/a/a3/Chicken.png" height=70 align=right>
 
 
 # Cod
-<img alt="Minecraft Cod Fish" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/4/41/Cod.png" height=100>
+<img alt="Minecraft Cod Fish" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/4/41/Cod.png" height=50 align=right>
 
 
 # Cow
