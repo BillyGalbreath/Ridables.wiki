@@ -1,8 +1,7 @@
-**Welcome to the Ridables wiki!**
-***
+#Welcome to the Ridables wiki!
+
 Ridables allows you to ride mobs with full WASD controls. Some mobs even have special abilities you can use, such as ghasts shooting fireballs, creepers exploding, evokers casting spells, and many others.
 
-***
 
 # Installation
 Download and put the `Ridables.jar` file into your plugins folder and restart your server.
@@ -15,8 +14,8 @@ After your changes are made, restart your server for changes to take effect.
 
 There is a `/ridables reload` command, but to enable/disable mobs **requires** a full server restart.
 
-# Movement/Controls:
 
+# Movement/Controls:
 ![Keyboard/Mouse Keybinds](https://github.com/BillyGalbreath/Ridables/blob/master/img/keyboard.png?raw=true)
 
 * WASD - movement keys (forward, strafe left, strafe right, backwards)
@@ -25,9 +24,8 @@ There is a `/ridables reload` command, but to enable/disable mobs **requires** a
 
 To get on a mob (to ride it) simply right click the mob.
 
-***
 
-**Select a Mob to learn more details about it**
+# Select a Mob to learn more details about it
 
 | | | | |
 | --- | --- | --- | --- |
