@@ -3,7 +3,7 @@
 
 Bats are a flying mob type.
 
-Using the WASD keys you can move the bat around in the direction you want to move it. You can adjust it's movement speed using the `speed` setting in the config.
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move it. You can adjust it's movement speed using the `speed` setting in the config.
 
 Pressing `spacebar` makes them fly upward. You can adjust the upward speed using the `vertical` setting in the config.
 
@@ -24,7 +24,15 @@ Releasing `spacebar` makes them slowly fall back to the ground. You can adjust t
 # Blaze
 <img alt="Minecraft Blaze" src="https://vignette.wikia.nocookie.net/minecraft/images/f/f2/Blaze_%28Icon%29.png/revision/latest?cb=20120816212913" height=110 align=right>
 
-Blazes are a flying mob type. When riding a blaze you can press `spacebar` to make them fly upward. Releasing `spacebar` makes them slowly fall back to the ground. Clicking either `left click` or `right click` with the mouse will cause the blaze to shoot a fireball in the direction you are looking.
+Blazes are a flying mob type.
+
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move it. You can adjust it's movement speed using the `speed` setting in the config.
+
+Pressing `spacebar` makes them fly upward. You can adjust the upward speed using the `vertical` setting in the config.
+
+Releasing `spacebar` makes them slowly fall back to the ground. You can adjust the falling speed using the `gravity` setting in the config.
+
+Using the mouse to `left click` or `right click` will cause the blaze to shoot a fireball in the direction you are looking. Use the `shoot.cooldown` setting in the config to control how often players can shoot fireballs. Use the `shoot.speed` setting in the config to control how fast the fireballs move. Use the `shoot.damage` setting in the config to control how much damage the fireballs deal to entities. Use the `shoot.grief` setting in the config to toggle whether these fireballs can do block damage or not.
 
 **Permissions**:
 - *`allow.ride.blaze`* - Allows players to ride blazes
