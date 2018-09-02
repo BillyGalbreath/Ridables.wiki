@@ -32,7 +32,7 @@ Pressing `spacebar` makes them fly upward. You can adjust the upward speed using
 
 Releasing `spacebar` makes them slowly fall back to the ground. You can adjust the falling speed using the `gravity` setting in the config.
 
-Using the mouse to `left click` or `right click` will cause the blaze to shoot a fireball in the direction you are looking. Use the `shoot.cooldown` setting in the config to control how often players can shoot fireballs. Use the `shoot.speed` setting in the config to control how fast the fireballs move. Use the `shoot.damage` setting in the config to control how much damage the fireballs deal to entities. Use the `shoot.grief` setting in the config to toggle whether these fireballs can do block damage or not.
+Using the mouse to `left click` or `right click` will make the blaze shoot a fireball in the direction you are looking. Use the `shoot.cooldown` setting in the config to control how often players can shoot fireballs. Use the `shoot.speed` setting in the config to control how fast the fireballs move. Use the `shoot.damage` setting in the config to control how much damage the fireballs deal to entities. Use the `shoot.grief` setting in the config to toggle whether these fireballs can do block damage or not.
 
 **Permissions**:
 - *`allow.ride.blaze`* - Allows players to ride blazes
@@ -55,7 +55,7 @@ Using the mouse to `left click` or `right click` will cause the blaze to shoot a
 # Cave Spider
 <img alt="Minecraft Cod Fish" src="https://lh3.googleusercontent.com/qy_oUG6JhHiWVvMErRyCgvK79HplUOykP-MHe9LBOX9daVRTdgTw_jX4wft7BBZ91Oe_D7WyJAxL22uPh11BAw=s80" height=80 align=right>
 
-Cave spiders are a wall climbing mob type.
+Cave spiders are a normal mob type.
 
 Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
 
@@ -137,7 +137,7 @@ Pressing the `spacebar` key will cause them to jump if they are on the ground. Y
 # Creeper
 <img alt="Minecraft Creeper" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0a/Creeper.png" height=100 align=right>
 
-Creepers are a special mob type.
+Creepers are a normal mob type.
 
 Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
 
@@ -167,7 +167,7 @@ If `explosion.damage` is set below `0.0` the normal amount of vanilla explosion 
 # Dolphin
 <img alt="Minecraft Dolphin" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0b/Dolphin.png" height=50 align=right>
 
-Dolphins are a special water mob type.
+Dolphins are a water mob type.
 
 Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
 
@@ -205,21 +205,40 @@ While riding a dolphin players can make them jump out of the water. Dolphins wil
 # Drowned
 <img alt="Minecraft Drowned" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/5/57/Drowned.png" height=100 align=right>
 
-Drowned text...
+Drowned zombies are a normal mob type.
+
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust their movement speed using the `speed` setting in the config.
+
+Pressing the `spacebar` key will cause them to jump if they are on the ground. You can adjust how high they can jump using the `jump-power` setting in the config, just be careful not to set it too high or they will take fall damage each time they come back down from jumping.
+
+Using the mouse to `left click` or `right click` will make the drowned throw a trident in the direction you are looking. Use the `shoot.cooldown` setting in the config to control how often players can throw tridents. Use the `shoot.speed` setting in the config to control how fast the tridents move. Use the `shoot.damage` setting in the config to control how much damage the tridents deal to entities. Use the `shoot.channeling` setting in the config to toggle whether these tridents have the [https://minecraft.gamepedia.com/Enchanting#Channeling](channeling enchantment) on them. Use the `shoot.require-trident` setting to only let drowned throw tridents if they are holding a trident in their hand.
+
+Tridents that are thrown from a drowned while it is being ridden **cannot** be picked up. This is to prevent "free" items from spawning into the game.
 
 **Permissions**:
  - *`allow.ride.drowned`* - Allows players to ride drowned zombies
+ - *`allow.shoot.drowned`* - Allows players to made drowned zombies throw tridents
 
 **Configuration**:
 
     drowned:
       enabled: false     # enable drowned as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      shoot:
+        cooldown: 20     # ticks to wait between shooting
+        speed: 1.0       # projectile speed
+        damage: 8.0      # damage per hit (1 heart = 2.0 damage)
+        channeling: true # thrown tridents have channeling enchantment
+        require-trident: false # drowned is required to be holding a trident to throw
 
 
 # Elder Guardian
 <img alt="Minecraft Elder Guardian" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/a/a4/Elder_Guardian.png/1200px-Elder_Guardian.png" height=90 align=right>
 
-Elder guardian text...
+Elder guardians are a water mob type.
+
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust their movement speed using the `speed` setting in the config.
 
 **Permissions**:
  - *`allow.ride.elder_guardian`* - Allows players to ride elder guardians
@@ -228,6 +247,7 @@ Elder guardian text...
 
     elder-guardian:
       enabled: false     # enable elder guardian as a ridable entity
+      speed: 1.0         # riding speed modifier
 
 
 # Ender Dragon
