@@ -14,6 +14,8 @@ After your changes are made, restart your server for changes to take effect.
 
 There is a `/ridables reload` command, but to enable/disable mobs **requires** a full server restart.
 
+And for the love of all that is good, never ever ever reload the plugin with the `/reload` command or anything like PlugMan. You have been warned ^_^
+
 
 # Movement/Controls:
 ![Keyboard/Mouse Keybinds](https://github.com/BillyGalbreath/Ridables/blob/master/img/keyboard.png?raw=true)
