@@ -179,10 +179,13 @@ If the `spacebar` setting is set to `dash` then the dolphin will have a short bo
 
 While riding a dolphin players can make them jump out of the water. Dolphins will **not** try to locate treasure while a player is riding them.
 
+Dolphins can be collected with a water bucket (similar to collecting fish) and placed back down from the bucket.
+
 **Permissions**:
  - *`allow.ride.dolphin`* - Allows players to ride dolphins
  - *`allow.shoot.dolphin`* - Allows players to make dolphins spit (when in shoot mode)
  - *`allow.special.dolphin`* - Allows players to make dolphins dash (when in dash mode)
+ - *`allow.collect.dolphin`* - Allows players to collect dolphins into a water bucket
 
 **Configuration**:
 
@@ -257,8 +260,13 @@ Using the `W` `A` `S` and `D` keys you can move them around in the direction you
 - WARNING: This mob is an experimental mob!
 - There are known issues with it that are being worked on!
 ```
+Ender dragons are a flying mob type.
 
-Ender dragon text...
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
+
+Looking up or down with the mouse while pressing `W` will make them fly up or down.
+
+If no keys are pressed the dragon will hover in the air.
 
 **Permissions**:
  - *`allow.ride.ender_dragon`* - Allows players to ride ender dragons
@@ -267,26 +275,48 @@ Ender dragon text...
 
     ender-dragon:
       enabled: false     # enable ender dragon as a ridable entity
+      speed: 1.0         # riding speed modifier
 
 
 # Enderman
 <img alt="Minecraft Enderman" src="https://vignette.wikia.nocookie.net/minecraft/images/0/05/Enderman_normal.png/revision/latest?cb=20130724211158" height=110 align=right>
 
-Enderman text...
+Endermen are a normal mob type.
+
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
+
+Pressing the `spacebar` key will cause them to jump if they are on the ground. You can adjust how high they can jump using the `jump-power` setting in the config, just be careful not to set it too high or they will take fall damage each time they come back down from jumping.
+
+Using mouse `right-click` you can make the ender pick up a block it is looking at, or place a block it has in its hands. Enderman can only pick up [https://minecraft.gamepedia.com/Enderman#Moving_blocks](certain types of blocks).
+
+You can toggle if enderman take damage when wet (in water or standing in rain) using the `when-wet.damage` setting in the config. With the `when-wet.eject` setting you can toggle if players get ejected when the enderman takes damage from water/rain.
+
+Use the `teleport-on-damage` setting to toggle whether the enderman will teleport to a random nearby location when it receives any type of damage.
 
 **Permissions**:
  - *`allow.ride.enderman`* - Allows players to ride endermen
+ - *`allow.special.enderman`* - Allows players to make endermen pick up and place blocks
 
 **Configuration**:
 
     enderman:
       enabled: false     # enable enderman as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      when-wet:          # Wet meaning in water or rain
+        damage: true     # Damage the enderman
+        eject: true      # Eject the rider
+      teleport-on-damage: true
 
 
 # Endermite
 <img alt="Minecraft Endermite" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/c/cf/Endermite.png" height=100 align=right>
 
-Endermite text...
+Endermites are a normal mob type.
+
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
+
+Pressing the `spacebar` key will cause them to jump if they are on the ground. You can adjust how high they can jump using the `jump-power` setting in the config, just be careful not to set it too high or they will take fall damage each time they come back down from jumping.
 
 **Permissions**:
  - *`allow.ride.endermite`* - Allows players to ride endermites
@@ -295,34 +325,63 @@ Endermite text...
 
     endermite:
       enabled: false     # enable endermite as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Evoker
 <img alt="Minecraft Evoker" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/2/28/Evoker_attacking.png" height=120 align=right>
 
-Evoker text...
+Evokers are a normal mob type.
+
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
+
+Pressing the `spacebar` key will cause them to jump if they are on the ground. You can adjust how high they can jump using the `jump-power` setting in the config, just be careful not to set it too high or they will take fall damage each time they come back down from jumping.
+
+Mouse `left-click` will cause the evoker to cast the fangs spell in a straight line in the direction you are looking.
+
+Mouse `right-click` will cause the evoker to cast the fangs spell in a circle around your current location
 
 **Permissions**:
  - *`allow.ride.evoker`* - Allows players to ride evokers
+ - *`allow.special.evoker`* - Allows players to make evokers cast fangs spell
 
 **Configuration**:
 
     evoker:
       enabled: false     # enable evoker as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      spell:
+        cooldown: 40     # ticks to wait between casting
+        damage: 6.0      # damage per hit (1 heart = 2.0 damage)
 
 
 # Ghast
 <img alt="Minecraft Ghast" src="https://vignette.wikia.nocookie.net/minecraft/images/8/89/Ghast.png/revision/latest?cb=20180523132224" height=100 align=right>
 
-Ghast text...
+Ghasts are a flying mob type.
+
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
+
+Use the mouse to look up or down while pressing `W` to make the ghast flying up or down.
+
+Pressing `spacebar` makes the ghast shoot a fireball in the direction you are looking. Use the `shoot.cooldown` to limit how often a player can shoot fireballs. Use the `shoot.speed` setting to set the speed of the fireball. Use the `shoot.damage` setting to set the amount of damage the fireball deals to entities. Use the `shoot.grief` setting to toggle if fireballs can do damage to blocks in the world
 
 **Permissions**:
  - *`allow.ride.ghast`* - Allows players to ride ghasts
+ - *`allow.shoot.ghast`* - Allows players to make ghasts shoot fireballs
 
 **Configuration**:
 
     ghast:
       enabled: false     # enable ghast as a ridable entity
+      speed: 1.0         # riding speed modifier
+      shoot:
+        cooldown: 20     # ticks to wait between shooting
+        speed: 1.0       # projectile speed
+        damage: 5.0      # damage per hit (1 heart = 2.0 damage)
+        grief: true      # whether fireballs can damage the blocks in the world
 
 
 # Giant
