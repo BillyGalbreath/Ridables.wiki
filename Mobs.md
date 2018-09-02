@@ -595,6 +595,7 @@ Phantom text...
 
 **Permissions**:
  - *`allow.ride.phantom`* - Allows players to ride phantoms
+ - *`allow.shoot.phantom`* - Allows players to make phantoms spit flames
 
 **Configuration**:
 
@@ -694,6 +695,7 @@ Shulker text...
 
 **Permissions**:
  - *`allow.ride.shulker`* - Allows players to ride shulkers
+ - *`allow.shoot.shulker`* - Allows players to make shulkers shoot bullets
 
 **Configuration**:
 
@@ -861,6 +863,7 @@ Turtle text...
 
 **Permissions**:
  - *`allow.ride.turtle`* - Allows players to ride turtles
+ - *`allow.collect.turtle`* - Allows players to collect turtles in water buckets
 
 **Configuration**:
 
@@ -939,6 +942,7 @@ Wither text...
 
 **Permissions**:
  - *`allow.ride.wither`* - Allows players to ride withers
+ - *`allow.shoot.wither`* - Allows players to make withers shoot skulls
 
 **Configuration**:
 
