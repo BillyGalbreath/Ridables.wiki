@@ -876,6 +876,11 @@ It will be added in a future update.
 # Villager
 <img alt="Minecraft Villager" src="https://media.forgecdn.net/avatars/86/315/636207926016331872.png" height=100 align=right>
 
+```diff
+- WARNING: DO NOT enable this if you use another
+- plugin with custom NPCs, like Citizens, etc
+```
+
 Villager text...
 
 **Permissions**:
@@ -884,8 +889,6 @@ Villager text...
 **Configuration**:
 
     villager:
-      # DO NOT enable this one if you use another
-      # plugin with custom NPCs, like Citizens, etc
       enabled: false     # enable villager as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
