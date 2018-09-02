@@ -396,7 +396,22 @@ Giant text...
 
     giant:
       enabled: false     # enable giant as a ridable entity
-
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      ai:
+        enabled: true    # Enable AI in giants
+        health: 100      # Max health of giants
+        follow: 32.0     # Follow distance (when looking for attackable targets, etc)
+        hostile: true    # Giants are hostile towards players (set to false to be neutral, meaning it will still attack if hit)
+        attack: 5.0      # Attack damage (1 heart = 2.0 damage)
+      spawn:
+        natural: false   # spawn naturally in world
+        max-light: 8         # maximum light level creature can spawn in
+        weight: 10       # weight of spawn attempt (0-100) (default is 10, which is similar to enderman spawn weight)
+        min-group: 1     # minimum number to spawn in a group
+        max-group: 1     # maximum number to spawn in a group
+        # list of biomes to spawn in (see https://minecraft.gamepedia.com/Biome#Biome_IDs)
+        biomes: [1,2,3,4,5,6,17,18,19,20,27,28,32,33,34,35,36,37,38,39,129,130,131,132,133,134,156,157,160,161,162,163,164,165,166,167]
 
 # Guardian
 <img alt="Minecraft Guardian" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/f/fd/Guardian.png/1200px-Guardian.png" height=70 align=right>
@@ -410,6 +425,7 @@ Guardian text...
 
     guardian:
       enabled: false     # enable guardian as a ridable entity
+      speed: 1.0         # riding speed modifier
 
 
 # Husk
@@ -424,6 +440,8 @@ Husk text...
 
     husk:
       enabled: false     # enable husk as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Illusioner
@@ -438,6 +456,16 @@ Illusioner text...
 
     illusioner:
       enabled: false     # enable illusioner as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      spawn:
+        natural: false   # spawn naturally in world
+        max-light: 8         # maximum light level creature can spawn in
+        weight: 5        # weight of spawn attempt (0-100) (default is 5, which is similar to witch spawn weight)
+        min-group: 1     # minimum number to spawn in a group
+        max-group: 1     # maximum number to spawn in a group
+        # list of biomes to spawn in (see https://minecraft.gamepedia.com/Biome#Biome_IDs)
+        biomes: [1,2,3,4,5,6,17,18,19,20,27,28,32,33,34,35,36,37,38,39,129,130,131,132,133,134,156,157,160,161,162,163,164,165,166,167]
 
 
 # Iron Golem
@@ -452,6 +480,8 @@ Iron golem text...
 
     iron-golem:
       enabled: false     # enable iron golem as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Llama
@@ -466,6 +496,9 @@ Llama text...
 
     llama:
       enabled: false     # enable llama as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      caravan: true      # create caravan while riding llama
 
 
 # Magma Cube
@@ -480,6 +513,7 @@ Magma cube text...
 
     magma-cube:
       enabled: false     # enable magma cube as a ridable entity
+      speed: 1.0         # riding speed modifier
 
 
 # Mooshroom
@@ -494,6 +528,8 @@ Mooshroom text...
 
     mooshroom:
       enabled: false     # enable mooshroom as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Ocelot
@@ -508,6 +544,8 @@ Ocelot text...
 
     ocelot:
       enabled: false     # enable ocelot as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Parrot
@@ -522,20 +560,9 @@ Parrot text...
 
     parrot:
       enabled: false     # enable parrot as a ridable entity
-
-
-# Phantom
-<img alt="Minecraft Phantom" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/e/ed/Phantom.gif" height=100 align=right>
-
-Phantom text...
-
-**Permissions**:
- - *`allow.ride.phantom`* - Allows players to ride phantoms
-
-**Configuration**:
-
-    phantom:
-      enabled: false     # enable phantom as a ridable entity
+      speed: 1.0         # riding speed modifier
+      vertical: 1.0      # vertical boost when pressing spacebar
+      gravity: 0.04      # amount of gravity while not in motion
 
 
 # Pig
@@ -550,6 +577,28 @@ Pig text...
 
     pig:
       enabled: false     # enable pig as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      saddle-back: true  # Get your saddle back by shift clicking the pig
+
+
+# Phantom
+<img alt="Minecraft Phantom" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/e/ed/Phantom.gif" height=100 align=right>
+
+Phantom text...
+
+**Permissions**:
+ - *`allow.ride.phantom`* - Allows players to ride phantoms
+
+**Configuration**:
+
+    phantom:
+      enabled: false     # enable phantom as a ridable entity
+      speed: 1.0         # riding speed modifier
+      gravity: 0.05      # amount of gravity while not in motion
+      fall-damage: true  # damage if fall too quickly
+      burn-in-sun: true  # burn in sunlight
+      shoot-damage: 1.0  # damage per hit (1 heart = 2.0 damage)
 
 
 # Polar Bear
@@ -564,6 +613,10 @@ Polar bear text...
 
     polar-bear:
       enabled: false     # enable polar bear as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      stand: true        # make polar bear stand and roar when pressing spacebar (while not moving)
 
 
 # Pufferfish
@@ -578,6 +631,7 @@ Pufferfish text...
 
     pufferfish:
       enabled: false     # enable pufferfish as a ridable entity
+      speed: 1.0         # riding speed modifier
 
 
 # Rabbit
@@ -592,6 +646,8 @@ Rabbit text...
 
     rabbit:
       enabled: false     # enable rabbit as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Salmon
@@ -606,6 +662,7 @@ Salmon text...
 
     salmon:
       enabled: false     # enable salmon as a ridable entity
+      speed: 1.0         # riding speed modifier
 
 
 # Sheep
@@ -620,6 +677,8 @@ Sheep text...
 
     sheep:
       enabled: false     # enable sheep as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Shulker
@@ -634,6 +693,11 @@ Shulker text...
 
     shulker:
       enabled: false     # enable shulker as a ridable entity
+      peek-height: 33    # height of shulker lid to be open when riding
+      shoot:
+        cooldown: 10     # ticks to wait between shooting
+        speed: 1.0       # projectile speed
+        damage: 4.0      # damage per hit (1 heart = 2.0 damage)
 
 
 # Silverfish
@@ -648,6 +712,8 @@ Silverfish text...
 
     silverfish:
       enabled: false     # enable silverfish as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Skeleton
@@ -662,7 +728,8 @@ Skeleton text...
 
     skeleton:
       enabled: false     # enable skeleton as a ridable entity
-
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 # Skeleton horse
 <img alt="Minecraft Skeleton Horse" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/d/de/Skeleton_Horse.png/200px-Skeleton_Horse.png?version=2de04dfea189102e515f7e0e22131f1e" height=110 align=right>
@@ -690,6 +757,7 @@ Slime text...
 
     slime:
       enabled: false     # enable slime as a ridable entity
+      speed: 1.0         # riding speed modifier
 
 
 # Snow Golem
@@ -704,6 +772,12 @@ Snow golem text...
 
     snowman:
       enabled: false     # enable snow golem as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      damage:
+        when-hot: true   # snowman takes damage when wet (rain/water)
+        when-wet: true   # snowman takes damage when too hot (hot biomes)
+      snow-trail: true   # leave a snow layer on ground where snowman walks
 
 
 # Spider
@@ -718,6 +792,10 @@ Spider text...
 
     spider:
       enabled: false     # enable spider as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      climb-walls: true  # enable climbing walls
+      climb-speed: 1.0   # speed of vertical climb
 
 
 # Squid
@@ -751,6 +829,8 @@ Stray text...
 
     stray:
       enabled: false     # enable stray as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Tropical Fish
@@ -765,6 +845,7 @@ Tropical fish text...
 
     tropical-fish:
       enabled: false     # enable tropical fish as a ridable entity
+      speed: 1.0         # riding speed modifier
 
 
 # Turtle
@@ -779,6 +860,9 @@ Turtle text...
 
     turtles:
       enabled: false     # enable turtles as a ridable entity
+      speed:
+        on-land: 1.0     # riding speed modifier on land
+        in-water: 1.0    # riding speed modifier in water
 
 
 # Vex
@@ -800,7 +884,10 @@ Villager text...
 **Configuration**:
 
     villager:
+      # (DO NOT enable this one if you use another plugin with custom NPCs, like Citizens, etc)
       enabled: false     # enable villager as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Vindicator
@@ -815,6 +902,8 @@ Vindicator text...
 
     vindicator:
       enabled: false     # enable vindicator as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Witch
@@ -829,6 +918,8 @@ Witch text...
 
     witch:
       enabled: false     # enable witch as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Wither
@@ -843,6 +934,14 @@ Wither text...
 
     wither:
       enabled: false     # enable wither as a ridable entity
+      speed: 1.0         # riding speed modifier
+      shoot:
+        cooldown: 20     # ticks to wait between shooting
+        speed: 1.0       # projectile speed
+        damage: 1.0      # damage per hit (1 heart = 2.0 damage)
+        heal: 1.0        # how much health to "steal" from entities per hit
+        grief: true      # whether wither skulls can damage the blocks in the world
+        effect-duration: 10 # long (in seconds) the "wither" effect is effective for
 
 
 # Wither Skeleton
@@ -857,6 +956,8 @@ Wither skeleton text...
 
     wither-skeleton:
       enabled: false     # enable wither skeleton as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Wolf
@@ -871,6 +972,8 @@ Wolf text...
 
     wolf:
       enabled: false     # enable wolf as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Zombie
@@ -885,6 +988,8 @@ Zombie text...
 
     zombie:
       enabled: false     # enable zombie as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Zombie Horse
@@ -913,6 +1018,8 @@ Zombie pigman text...
 
     zombie-pigman:
       enabled: false     # enable zombie pigman as a ridable entity
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
 
 
 # Zombie Villager
@@ -927,4 +1034,5 @@ Zombie villager text...
 
     zombie-villagers:
       enabled: false     # enable zombie villager as a ridable entity
-
+      speed: 1.0         # riding speed modifier
+      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
