@@ -615,8 +615,8 @@ Polar bear text...
       enabled: false     # enable polar bear as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
-      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
-      stand: true        # make polar bear stand and roar when pressing spacebar (while not moving)
+      step-height: 0.6   # block height of step
+      stand: true        # make polar bear stand and roar with spacebar
 
 
 # Pufferfish
@@ -884,7 +884,8 @@ Villager text...
 **Configuration**:
 
     villager:
-      # (DO NOT enable this one if you use another plugin with custom NPCs, like Citizens, etc)
+      # DO NOT enable this one if you use another
+      # plugin with custom NPCs, like Citizens, etc
       enabled: false     # enable villager as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
