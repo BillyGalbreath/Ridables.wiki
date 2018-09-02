@@ -723,9 +723,20 @@ Spider text...
 # Squid
 <img alt="Minecraft Squid" src="https://vignette.wikia.nocookie.net/minecraft/images/8/81/Squid.png/revision/latest?cb=20180521092035" height=120 align=right>
 
-Squid is not yet implemented into the plugin.
+Squid is a water mob type.
 
-It will be added in a future update.
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
+
+Looking up or down with the mouse while pressing the `W` or `S` keys will cause the squid to swim up or down.
+
+**Permissions**:
+ - *`allow.ride.squid`* - Allows players to ride squid
+
+**Configuration**:
+
+    squid:
+      enabled: false     # enable squid as a ridable entity
+      speed: 1.0         # riding speed modifier
 
 
 # Stray
