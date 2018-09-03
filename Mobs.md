@@ -555,7 +555,7 @@ Ocelot text...
 
 
 # Parrot
-<img alt="Minecraft Parrot" src="https://vignette.wikia.nocookie.net/minecraft/images/3/3d/Parrots.gif/revision/latest?cb=20170622145752" height=70 align=right>
+<img alt="Minecraft Parrot" src="https://vignette.wikia.nocookie.net/minecraft/images/3/3d/Parrots.gif/revision/latest?cb=20170622145752" height=90 align=right>
 
 Parrot text...
 
