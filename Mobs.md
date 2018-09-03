@@ -989,7 +989,7 @@ Wither skeleton text...
 
 
 # Wolf
-<img alt="Minecraft Wolf" src="https://vignette.wikia.nocookie.net/minecraft/images/6/6e/200px-Wolf_%28Wild%29.png/revision/latest?cb=20160502022936" height=70 align=right>
+<img alt="Minecraft Wolf" src="https://vignette.wikia.nocookie.net/minecraft360/images/7/78/Wolf_Animated_GIF.gif/revision/latest?cb=20160120151712" height=70 align=right>
 
 Wolf text...
 
