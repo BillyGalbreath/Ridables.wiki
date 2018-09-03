@@ -539,7 +539,7 @@ Mooshroom text...
 
 
 # Ocelot
-<img alt="Minecraft Ocelot" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/0d/Ocelot.png" height=50 align=right>
+<img alt="Minecraft Ocelot" src="https://vignette.wikia.nocookie.net/minecraft/images/7/70/Cats.gif/revision/latest?cb=20120217150254" height=50 align=right>
 
 Ocelot text...
 
