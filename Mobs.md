@@ -364,7 +364,7 @@ Ghasts are a flying mob type.
 
 Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
 
-Use the mouse to look up or down while pressing `W` to make the ghast flying up or down.
+Use the mouse to look up or down while pressing `W` to make the ghast fly up or down.
 
 Pressing `spacebar` makes the ghast shoot a fireball in the direction you are looking. Use the `shoot.cooldown` to limit how often a player can shoot fireballs. Use the `shoot.speed` setting to set the speed of the fireball. Use the `shoot.damage` setting to set the amount of damage the fireball deals to entities. Use the `shoot.grief` setting to toggle if fireballs can do damage to blocks in the world
 
@@ -877,9 +877,23 @@ Turtle text...
 # Vex
 <img alt="Minecraft Vex" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/b/bc/Vex.png/250px-Vex.png?version=6e91eb682d7d8c6fc630b3ce207b1734" height=70 align=right>
 
-Vex is not yet implemented into the plugin.
+Vex is a flying mob type.
 
-It will be added in a future update.
+Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
+
+Use the mouse to look up or down while pressing `W` to make the vex fly up or down.
+
+If `noclip` is set to `true` the vex will be able to fly through walls and the ground. The player **will** take suffocation damage as a "cost" to use this ability. Players cannot go below Y coordinate 0 (hardcoded into plugin).
+
+**Permissions**:
+ - *`allow.ride.vex`* - Allows players to ride vex
+
+**Configuration**:
+
+    vex:
+      enabled: false     # enable vex as a ridable entity
+      speed: 1.0         # riding speed modifier
+      noclip: false      # set to true to allow clipping through walls
 
 
 # Villager
