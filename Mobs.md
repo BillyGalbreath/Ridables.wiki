@@ -875,7 +875,7 @@ Turtle text...
 
 
 # Vex
-<img alt="Minecraft Vex" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/b/bc/Vex.png/250px-Vex.png?version=6e91eb682d7d8c6fc630b3ce207b1734" height=70 align=right>
+<img alt="Minecraft Vex" src="https://vignette.wikia.nocookie.net/minecraftpocketedition/images/4/4f/Vex.gif/revision/latest?cb=20170710013128" height=70 align=right>
 
 Vex is a flying mob type.
 
