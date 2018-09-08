@@ -10,7 +10,8 @@ Pressing `spacebar` makes them fly upward. You can adjust the upward speed using
 Releasing `spacebar` makes them slowly fall back to the ground. You can adjust the falling speed using the `gravity` setting in the config.
 
 **Permissions**:
- - *`allow.ride.bat`* - Allows players to ride bats
+- *`allow.ride.bat`* - Allows players to ride bats
+- *`allow.teleport.bat`* - Allows players to teleport with bats
 
 **Configuration**:
 
@@ -37,6 +38,7 @@ Using the mouse to `left click` or `right click` will make the blaze shoot a fir
 **Permissions**:
 - *`allow.ride.blaze`* - Allows players to ride blazes
 - *`allow.shoot.blaze`* - Allows players to use mouse clicks to make blazes shoot fireballs
+- *`allow.teleport.blaze`* - Allows players to teleport with blazes
 
 **Configuration**:
 
@@ -64,7 +66,8 @@ To climb walls, use the `W` key to keep moving forward into the wall. Releasing 
 Pressing the `spacebar` key will cause them to jump if they are on the ground. You can adjust how high they can jump using the `jump-power` setting in the config, just be careful not to set it too high or they will take fall damage each time they come back down from jumping.
 
 **Permissions**:
- - *`allow.ride.cave_spider`* - Allows players to ride cave spiders
+- *`allow.ride.cave_spider`* - Allows players to ride cave spiders
+- *`allow.teleport.cave_spider`* - Allows players to teleport with cave spiders
 
 **Configuration**:
 
@@ -88,7 +91,8 @@ Pressing the `spacebar` key will make it jump. You can adjust it's jump height u
 Chickens will not take fall damage, as they will always float down towards the ground slowly regardless of height.
 
 **Permissions**:
- - *`allow.ride.chicken`* - Allows players to ride chickens
+- *`allow.ride.chicken`* - Allows players to ride chickens
+- *`allow.teleport.chicken`* - Allows players to teleport with chickens
 
 **Configuration**:
 
@@ -106,7 +110,8 @@ Cod fish is a water type mob.
 Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust it's movement speed using the `speed` setting in the config.
 
 **Permissions**:
- - *`allow.ride.cod`* - Allows players to ride cod fish
+- *`allow.ride.cod`* - Allows players to ride cod fish
+- *`allow.teleport.cod`* - Allows players to teleport with cod fish
 
 **Configuration**:
 
@@ -124,7 +129,8 @@ Using the `W` `A` `S` and `D` keys you can move them around in the direction you
 Pressing the `spacebar` key will cause them to jump if they are on the ground. You can adjust how high they can jump using the `jump-power` setting in the config, just be careful not to set it too high or they will take fall damage each time they come back down from jumping.
 
 **Permissions**:
- - *`allow.ride.cow`* - Allows players to ride cows
+- *`allow.ride.cow`* - Allows players to ride cows
+- *`allow.teleport.cow`* - Allows players to teleport with cows
 
 **Configuration**:
 
@@ -150,8 +156,9 @@ If `explosion.damage` is set above `0.0` the damage will be applied to all nearb
 If `explosion.damage` is set below `0.0` the normal amount of vanilla explosion damage will be dealt.
 
 **Permissions**:
- - *`allow.ride.creeper`* - Allows players to ride creepers
- - *`allow.special.creeper`* - Allows players to ignite creepers
+- *`allow.ride.creeper`* - Allows players to ride creepers
+- *`allow.special.creeper`* - Allows players to ignite creepers
+- *`allow.teleport.creeper`* - Allows players to teleport with creepers
 
 **Configuration**:
 
@@ -182,10 +189,12 @@ While riding a dolphin players can make them jump out of the water. Dolphins wil
 Dolphins can be collected with a water bucket (similar to collecting fish) and placed back down from the bucket.
 
 **Permissions**:
- - *`allow.ride.dolphin`* - Allows players to ride dolphins
- - *`allow.shoot.dolphin`* - Allows players to make dolphins spit (when in shoot mode)
- - *`allow.special.dolphin`* - Allows players to make dolphins dash (when in dash mode)
- - *`allow.collect.dolphin`* - Allows players to collect dolphins into a water bucket
+- *`allow.collect.dolphin`* - Allows players to collect dolphins into a water bucket
+- *`allow.ride.dolphin`* - Allows players to ride dolphins
+- *`allow.shoot.dolphin`* - Allows players to make dolphins spit (when in shoot mode)
+- *`allow.special.dolphin`* - Allows players to make dolphins dash (when in dash mode)
+- *`allow.teleport.dolphin`* - Allows players to teleport with dolphins
+
 
 **Configuration**:
 
@@ -219,8 +228,9 @@ Using the mouse to `left click` or `right click` will make the drowned throw a t
 Tridents that are thrown from a drowned while it is being ridden **cannot** be picked up. This is to prevent "free" items from spawning into the game.
 
 **Permissions**:
- - *`allow.ride.drowned`* - Allows players to ride drowned zombies
- - *`allow.shoot.drowned`* - Allows players to made drowned zombies throw tridents
+- *`allow.ride.drowned`* - Allows players to ride drowned zombies
+- *`allow.shoot.drowned`* - Allows players to made drowned zombies throw tridents
+- *`allow.teleport.drowned`* - Allows players to teleport with drowned zombies
 
 **Configuration**:
 
@@ -244,7 +254,8 @@ Elder guardians are a water mob type.
 Using the `W` `A` `S` and `D` keys you can move them around in the direction you want to move them. You can adjust their movement speed using the `speed` setting in the config.
 
 **Permissions**:
- - *`allow.ride.elder_guardian`* - Allows players to ride elder guardians
+- *`allow.ride.elder_guardian`* - Allows players to ride elder guardians
+- *`allow.teleport.elder_guardian`* - Allows players to teleport with elder guardians
 
 **Configuration**:
 
@@ -269,7 +280,8 @@ Looking up or down with the mouse while pressing `W` will make them fly up or do
 If no keys are pressed the dragon will hover in the air.
 
 **Permissions**:
- - *`allow.ride.ender_dragon`* - Allows players to ride ender dragons
+- *`allow.ride.ender_dragon`* - Allows players to ride ender dragons
+- *`allow.teleport.ender_dragon`* - Allows players to teleport with ender dragons
 
 **Configuration**:
 
@@ -294,8 +306,9 @@ You can toggle if enderman take damage when wet (in water or standing in rain) u
 Use the `teleport-on-damage` setting to toggle whether the enderman will teleport to a random nearby location when it receives any type of damage.
 
 **Permissions**:
- - *`allow.ride.enderman`* - Allows players to ride endermen
- - *`allow.special.enderman`* - Allows players to make endermen pick up and place blocks
+- *`allow.ride.enderman`* - Allows players to ride endermen
+- *`allow.special.enderman`* - Allows players to make endermen pick up and place blocks
+- *`allow.teleport.enderman`* - Allows players to teleport with endermen
 
 **Configuration**:
 
@@ -319,7 +332,8 @@ Using the `W` `A` `S` and `D` keys you can move them around in the direction you
 Pressing the `spacebar` key will cause them to jump if they are on the ground. You can adjust how high they can jump using the `jump-power` setting in the config, just be careful not to set it too high or they will take fall damage each time they come back down from jumping.
 
 **Permissions**:
- - *`allow.ride.endermite`* - Allows players to ride endermites
+- *`allow.ride.endermite`* - Allows players to ride endermites
+- *`allow.teleport.endermite`* - Allows players to teleport with endermites
 
 **Configuration**:
 
@@ -343,8 +357,9 @@ Mouse `left-click` will cause the evoker to cast the fangs spell in a straight l
 Mouse `right-click` will cause the evoker to cast the fangs spell in a circle around your current location
 
 **Permissions**:
- - *`allow.ride.evoker`* - Allows players to ride evokers
- - *`allow.special.evoker`* - Allows players to make evokers cast fangs spell
+- *`allow.ride.evoker`* - Allows players to ride evokers
+- *`allow.special.evoker`* - Allows players to make evokers cast fangs spell
+- *`allow.teleport.evoker`* - Allows players to teleport with evokers
 
 **Configuration**:
 
@@ -369,8 +384,9 @@ Use the mouse to look up or down while pressing `W` to make the ghast fly up or 
 Pressing `spacebar` makes the ghast shoot a fireball in the direction you are looking. Use the `shoot.cooldown` to limit how often a player can shoot fireballs. Use the `shoot.speed` setting to set the speed of the fireball. Use the `shoot.damage` setting to set the amount of damage the fireball deals to entities. Use the `shoot.grief` setting to toggle if fireballs can do damage to blocks in the world
 
 **Permissions**:
- - *`allow.ride.ghast`* - Allows players to ride ghasts
- - *`allow.shoot.ghast`* - Allows players to make ghasts shoot fireballs
+- *`allow.ride.ghast`* - Allows players to ride ghasts
+- *`allow.shoot.ghast`* - Allows players to make ghasts shoot fireballs
+- *`allow.teleport.ghast`* - Allows players to teleport with ghasts
 
 **Configuration**:
 
@@ -392,7 +408,8 @@ Giant text...
 https://minecraft.gamepedia.com/Biome#Biome_IDs
 
 **Permissions**:
- - *`allow.ride.giant`* - Allows players to ride giants
+- *`allow.ride.giant`* - Allows players to ride giants
+- *`allow.teleport.giants`* - Allows players to teleport with giants
 
 **Configuration**:
 
@@ -422,7 +439,8 @@ https://minecraft.gamepedia.com/Biome#Biome_IDs
 Guardian text...
 
 **Permissions**:
- - *`allow.ride.guardian`* - Allows players to ride guardians
+- *`allow.ride.guardian`* - Allows players to ride guardians
+- *`allow.teleport.guardian`* - Allows players to teleport with guardians
 
 **Configuration**:
 
@@ -437,7 +455,8 @@ Guardian text...
 Husk text...
 
 **Permissions**:
- - *`allow.ride.husk`* - Allows players to ride husk zombies
+- *`allow.ride.husk`* - Allows players to ride husk zombies
+- *`allow.teleport.husk`* - Allows players to teleport with husk zombies
 
 **Configuration**:
 
@@ -455,7 +474,8 @@ Illusioner text...
 https://minecraft.gamepedia.com/Biome#Biome_IDs
 
 **Permissions**:
- - *`allow.ride.illusioner`* - Allows players to ride illusioners
+- *`allow.ride.illusioner`* - Allows players to ride illusioners
+- *`allow.teleport.illusioner`* - Allows players to teleport with illusioners
 
 **Configuration**:
 
@@ -480,7 +500,8 @@ https://minecraft.gamepedia.com/Biome#Biome_IDs
 Iron golem text...
 
 **Permissions**:
- - *`allow.ride.iron_golem`* - Allows players to ride iron golems
+- *`allow.ride.iron_golem`* - Allows players to ride iron golems
+- *`allow.teleport.iron_golem`* - Allows players to teleport with iron golems
 
 **Configuration**:
 
@@ -496,7 +517,8 @@ Iron golem text...
 Llama text...
 
 **Permissions**:
- - *`allow.ride.llama`* - Allows players to ride llamas
+- *`allow.ride.llama`* - Allows players to ride llamas
+- *`allow.teleport.llama`* - Allows players to teleport with llamas
 
 **Configuration**:
 
@@ -513,7 +535,8 @@ Llama text...
 Magma cube text...
 
 **Permissions**:
- - *`allow.ride.magma_cube`* - Allows players to ride magma cubes
+- *`allow.ride.magma_cube`* - Allows players to ride magma cubes
+- *`allow.teleport.magma_cube`* - Allows players to teleport with magma cubes
 
 **Configuration**:
 
@@ -528,7 +551,8 @@ Magma cube text...
 Mooshroom text...
 
 **Permissions**:
- - *`allow.ride.mooshroom`* - Allows players to ride mooshrooms
+- *`allow.ride.mooshroom`* - Allows players to ride mooshrooms
+- *`allow.teleport.mooshrooms`* - Allows players to teleport with mooshrooms
 
 **Configuration**:
 
@@ -544,7 +568,8 @@ Mooshroom text...
 Ocelot text...
 
 **Permissions**:
- - *`allow.ride.ocelot`* - Allows players to ride ocelots
+- *`allow.ride.ocelot`* - Allows players to ride ocelots
+- *`allow.teleport.ocelot`* - Allows players to teleport with ocelots
 
 **Configuration**:
 
@@ -560,7 +585,7 @@ Ocelot text...
 Parrot text...
 
 **Permissions**:
- - *`allow.ride.parrot`* - Allows players to ride parrots
+- *`allow.ride.parrot`* - Allows players to ride parrots
 
 **Configuration**:
 
