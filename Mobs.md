@@ -774,7 +774,7 @@ Slime text...
 Snow golem text...
 
 **Permissions**:
- - *`allow.ride.snowman`* - Allows players to ride snow golems
+ - *`allow.ride.snow_golem`* - Allows players to ride snow golems
 
 **Configuration**:
 
