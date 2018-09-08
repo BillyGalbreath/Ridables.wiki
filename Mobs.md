@@ -586,6 +586,7 @@ Parrot text...
 
 **Permissions**:
 - *`allow.ride.parrot`* - Allows players to ride parrots
+- *`allow.teleport.parrot`* - Allows players to teleport with parrots
 
 **Configuration**:
 
@@ -602,7 +603,8 @@ Parrot text...
 Pig text...
 
 **Permissions**:
- - *`allow.ride.pig`* - Allows players to ride pigs
+- *`allow.ride.pig`* - Allows players to ride pigs
+- *`allow.teleport.pig`* - Allows players to teleport with pigs
 
 **Configuration**:
 
@@ -619,8 +621,9 @@ Pig text...
 Phantom text...
 
 **Permissions**:
- - *`allow.ride.phantom`* - Allows players to ride phantoms
- - *`allow.shoot.phantom`* - Allows players to make phantoms spit flames
+- *`allow.ride.phantom`* - Allows players to ride phantoms
+- *`allow.shoot.phantom`* - Allows players to make phantoms spit flames
+- *`allow.teleport.phantom`* - Allows players to teleport with phantoms
 
 **Configuration**:
 
@@ -639,7 +642,8 @@ Phantom text...
 Polar bear text...
 
 **Permissions**:
- - *`allow.ride.polar_bear`* - Allows players to ride polar bears
+- *`allow.ride.polar_bear`* - Allows players to ride polar bears
+- *`allow.teleport.polar_bear`* - Allows players to teleport with polar bears
 
 **Configuration**:
 
@@ -657,7 +661,8 @@ Polar bear text...
 Pufferfish text...
 
 **Permissions**:
- - *`allow.ride.pufferfish`* - Allows players to ride pufferfish
+- *`allow.ride.pufferfish`* - Allows players to ride pufferfish
+- *`allow.teleport.pufferfish`* - Allows players to teleport with pufferfish
 
 **Configuration**:
 
@@ -672,7 +677,8 @@ Pufferfish text...
 Rabbit text...
 
 **Permissions**:
- - *`allow.ride.rabbit`* - Allows players to ride rabbits
+- *`allow.ride.rabbit`* - Allows players to ride rabbits
+- *`allow.teleport.rabbit`* - Allows players to teleport with rabbits
 
 **Configuration**:
 
@@ -688,7 +694,8 @@ Rabbit text...
 Salmon text...
 
 **Permissions**:
- - *`allow.ride.salmon`* - Allows players to ride salmon
+- *`allow.ride.salmon`* - Allows players to ride salmon
+- *`allow.teleport.salmon`* - Allows players to teleport with salmon
 
 **Configuration**:
 
@@ -703,7 +710,8 @@ Salmon text...
 Sheep text...
 
 **Permissions**:
- - *`allow.ride.sheep`* - Allows players to ride sheep
+- *`allow.ride.sheep`* - Allows players to ride sheep
+- *`allow.teleport.sheep`* - Allows players to teleport with sheep
 
 **Configuration**:
 
@@ -719,8 +727,9 @@ Sheep text...
 Shulker text...
 
 **Permissions**:
- - *`allow.ride.shulker`* - Allows players to ride shulkers
- - *`allow.shoot.shulker`* - Allows players to make shulkers shoot bullets
+- *`allow.ride.shulker`* - Allows players to ride shulkers
+- *`allow.shoot.shulker`* - Allows players to make shulkers shoot bullets
+- *`allow.teleport.shulker`* - Allows players to teleport with shulkers
 
 **Configuration**:
 
@@ -739,7 +748,8 @@ Shulker text...
 Silverfish text...
 
 **Permissions**:
- - *`allow.ride.silverfish`* - Allows players to ride silverfish
+- *`allow.ride.silverfish`* - Allows players to ride silverfish
+- *`allow.teleport.silverfish`* - Allows players to teleport with silverfish
 
 **Configuration**:
 
@@ -755,7 +765,8 @@ Silverfish text...
 Skeleton text...
 
 **Permissions**:
- - *`allow.ride.skeleton`* - Allows players to ride skeletons
+- *`allow.ride.skeleton`* - Allows players to ride skeletons
+- *`allow.teleport.skeleton`* - Allows players to teleport with skeletons
 
 **Configuration**:
 
@@ -770,7 +781,8 @@ Skeleton text...
 Skeleton horse text...
 
 **Permissions**:
- - *`allow.ride.skeleton_horse`* - Allows players to ride skeleton horses
+- *`allow.ride.skeleton_horse`* - Allows players to ride skeleton horses
+- *`allow.teleport.skeleton_horse`* - Allows players to teleport with skeleton horses
 
 **Configuration**:
 
@@ -784,7 +796,8 @@ Skeleton horse text...
 Slime text...
 
 **Permissions**:
- - *`allow.ride.slime`* - Allows players to ride slimes
+- *`allow.ride.slime`* - Allows players to ride slimes
+- *`allow.teleport.slimes`* - Allows players to teleport with slimes
 
 **Configuration**:
 
@@ -799,7 +812,8 @@ Slime text...
 Snow golem text...
 
 **Permissions**:
- - *`allow.ride.snow_golem`* - Allows players to ride snow golems
+- *`allow.ride.snow_golem`* - Allows players to ride snow golems
+- *`allow.teleport.snow_golem`* - Allows players to teleport with snow golems
 
 **Configuration**:
 
@@ -819,7 +833,8 @@ Snow golem text...
 Spider text...
 
 **Permissions**:
- - *`allow.ride.spider`* - Allows players to ride spiders
+- *`allow.ride.spider`* - Allows players to ride spiders
+- *`allow.teleport.spider`* - Allows players to teleport with spiders
 
 **Configuration**:
 
@@ -841,7 +856,9 @@ Using the `W` `A` `S` and `D` keys you can move them around in the direction you
 Looking up or down with the mouse while pressing the `W` or `S` keys will cause the squid to swim up or down.
 
 **Permissions**:
- - *`allow.ride.squid`* - Allows players to ride squid
+- *`allow.collect.squid`* - Allows players to collect squids in water buckets
+- *`allow.ride.squid`* - Allows players to ride squids
+- *`allow.teleport.squid`* - Allows players to teleport with squids
 
 **Configuration**:
 
@@ -856,7 +873,8 @@ Looking up or down with the mouse while pressing the `W` or `S` keys will cause 
 Stray text...
 
 **Permissions**:
- - *`allow.ride.stray`* - Allows players to ride stray zombies
+- *`allow.ride.stray`* - Allows players to ride stray zombies
+- *`allow.teleport.stray`* - Allows players to teleport with stray zombies
 
 **Configuration**:
 
@@ -872,7 +890,8 @@ Stray text...
 Tropical fish text...
 
 **Permissions**:
- - *`allow.ride.tropical_fish`* - Allows players to ride tropical fish
+- *`allow.ride.tropical_fish`* - Allows players to ride tropical fish
+- *`allow.teleport.tropical_fish`* - Allows players to teleport with tropical fish
 
 **Configuration**:
 
@@ -887,8 +906,9 @@ Tropical fish text...
 Turtle text...
 
 **Permissions**:
- - *`allow.ride.turtle`* - Allows players to ride turtles
- - *`allow.collect.turtle`* - Allows players to collect turtles in water buckets
+- *`allow.collect.turtle`* - Allows players to collect turtles in water buckets
+- *`allow.ride.turtle`* - Allows players to ride turtles
+- *`allow.teleport.turtle`* - Allows players to teleport with turtles
 
 **Configuration**:
 
@@ -911,7 +931,8 @@ Use the mouse to look up or down while pressing `W` to make the vex fly up or do
 If `noclip` is set to `true` the vex will be able to fly through walls and the ground. The player **will** take suffocation damage as a "cost" to use this ability. Players cannot go below Y coordinate 0 (hardcoded into plugin).
 
 **Permissions**:
- - *`allow.ride.vex`* - Allows players to ride vex
+- *`allow.ride.vex`* - Allows players to ride vex
+- *`allow.teleport.vex`* - Allows players to teleport with vex
 
 **Configuration**:
 
@@ -932,7 +953,8 @@ If `noclip` is set to `true` the vex will be able to fly through walls and the g
 Villager text...
 
 **Permissions**:
- - *`allow.ride.villager`* - Allows players to ride villagers
+- *`allow.ride.villager`* - Allows players to ride villagers
+- *`allow.teleport.villager`* - Allows players to teleport with villagers
 
 **Configuration**:
 
@@ -948,7 +970,8 @@ Villager text...
 Vindicator text...
 
 **Permissions**:
- - *`allow.ride.vindicator`* - Allows players to ride vindicators
+- *`allow.ride.vindicator`* - Allows players to ride vindicators
+- *`allow.teleport.vindicator`* - Allows players to teleport with vindicators
 
 **Configuration**:
 
@@ -964,7 +987,8 @@ Vindicator text...
 Witch text...
 
 **Permissions**:
- - *`allow.ride.witch`* - Allows players to ride witches
+- *`allow.ride.witch`* - Allows players to ride witches
+- *`allow.teleport.witch`* - Allows players to teleport with witches
 
 **Configuration**:
 
@@ -980,8 +1004,9 @@ Witch text...
 Wither text...
 
 **Permissions**:
- - *`allow.ride.wither`* - Allows players to ride withers
- - *`allow.shoot.wither`* - Allows players to make withers shoot skulls
+- *`allow.ride.wither`* - Allows players to ride withers
+- *`allow.shoot.wither`* - Allows players to make withers shoot skulls
+- *`allow.teleport.wither`* - Allows players to teleport with withers
 
 **Configuration**:
 
@@ -1003,7 +1028,8 @@ Wither text...
 Wither skeleton text...
 
 **Permissions**:
- - *`allow.ride.wither_skeleton`* - Allows players to ride wither skeletons
+- *`allow.ride.wither_skeleton`* - Allows players to ride wither skeletons
+- *`allow.teleport.wither_skeleton`* - Allows players to teleport with wither skeletons
 
 **Configuration**:
 
@@ -1019,7 +1045,8 @@ Wither skeleton text...
 Wolf text...
 
 **Permissions**:
- - *`allow.ride.wolf`* - Allows players to ride wolves
+- *`allow.ride.wolf`* - Allows players to ride wolves
+- *`allow.teleport.wolf`* - Allows players to teleport with wolves
 
 **Configuration**:
 
@@ -1035,7 +1062,8 @@ Wolf text...
 Zombie text...
 
 **Permissions**:
- - *`allow.ride.zombie`* - Allows players to ride zombies
+- *`allow.ride.zombie`* - Allows players to ride zombies
+- *`allow.teleport.zombie`* - Allows players to teleport with zombies
 
 **Configuration**:
 
@@ -1051,7 +1079,8 @@ Zombie text...
 Zombie horse text...
 
 **Permissions**:
- - *`allow.ride.zombie_horse`* - Allows players to ride zombie horse
+- *`allow.ride.zombie_horse`* - Allows players to ride zombie horse
+- *`allow.teleport.zombie_horse`* - Allows players to teleport with zombie horses
 
 **Configuration**:
 
@@ -1065,7 +1094,8 @@ Zombie horse text...
 Zombie pigman text...
 
 **Permissions**:
- - *`allow.ride.zombie_pigman`* - Allows players to ride zombie pigmen
+- *`allow.ride.zombie_pigman`* - Allows players to ride zombie pigmen
+- *`allow.teleport.zombie_pigman`* - Allows players to teleport with zombie pigmen
 
 **Configuration**:
 
@@ -1081,7 +1111,8 @@ Zombie pigman text...
 Zombie villager text...
 
 **Permissions**:
- - *`allow.ride.zombie_villager`* - Allows players to ride zombie villagers
+- *`allow.ride.zombie_villager`* - Allows players to ride zombie villagers
+- *`allow.teleport.zombie_villager`* - Allows players to teleport with zombie villagers
 
 **Configuration**:
 
