@@ -11,7 +11,6 @@ Releasing `spacebar` makes them slowly fall back to the ground. You can adjust t
 
 **Permissions**:
 - *`allow.ride.bat`* - Allows players to ride bats
-- *`allow.teleport.bat`* - Allows players to teleport with bats
 
 **Configuration**:
 
@@ -38,7 +37,6 @@ Using the mouse to `left click` or `right click` will make the blaze shoot a fir
 **Permissions**:
 - *`allow.ride.blaze`* - Allows players to ride blazes
 - *`allow.shoot.blaze`* - Allows players to use mouse clicks to make blazes shoot fireballs
-- *`allow.teleport.blaze`* - Allows players to teleport with blazes
 
 **Configuration**:
 
@@ -67,7 +65,6 @@ Pressing the `spacebar` key will cause them to jump if they are on the ground. Y
 
 **Permissions**:
 - *`allow.ride.cave_spider`* - Allows players to ride cave spiders
-- *`allow.teleport.cave_spider`* - Allows players to teleport with cave spiders
 
 **Configuration**:
 
@@ -92,7 +89,6 @@ Chickens will not take fall damage, as they will always float down towards the g
 
 **Permissions**:
 - *`allow.ride.chicken`* - Allows players to ride chickens
-- *`allow.teleport.chicken`* - Allows players to teleport with chickens
 
 **Configuration**:
 
@@ -111,7 +107,6 @@ Using the `W` `A` `S` and `D` keys you can move them around in the direction you
 
 **Permissions**:
 - *`allow.ride.cod`* - Allows players to ride cod fish
-- *`allow.teleport.cod`* - Allows players to teleport with cod fish
 
 **Configuration**:
 
@@ -130,7 +125,6 @@ Pressing the `spacebar` key will cause them to jump if they are on the ground. Y
 
 **Permissions**:
 - *`allow.ride.cow`* - Allows players to ride cows
-- *`allow.teleport.cow`* - Allows players to teleport with cows
 
 **Configuration**:
 
@@ -158,7 +152,6 @@ If `explosion.damage` is set below `0.0` the normal amount of vanilla explosion 
 **Permissions**:
 - *`allow.ride.creeper`* - Allows players to ride creepers
 - *`allow.special.creeper`* - Allows players to ignite creepers
-- *`allow.teleport.creeper`* - Allows players to teleport with creepers
 
 **Configuration**:
 
@@ -193,7 +186,6 @@ Dolphins can be collected with a water bucket (similar to collecting fish) and p
 - *`allow.ride.dolphin`* - Allows players to ride dolphins
 - *`allow.shoot.dolphin`* - Allows players to make dolphins spit (when in shoot mode)
 - *`allow.special.dolphin`* - Allows players to make dolphins dash (when in dash mode)
-- *`allow.teleport.dolphin`* - Allows players to teleport with dolphins
 
 
 **Configuration**:
@@ -230,7 +222,6 @@ Tridents that are thrown from a drowned while it is being ridden **cannot** be p
 **Permissions**:
 - *`allow.ride.drowned`* - Allows players to ride drowned zombies
 - *`allow.shoot.drowned`* - Allows players to made drowned zombies throw tridents
-- *`allow.teleport.drowned`* - Allows players to teleport with drowned zombies
 
 **Configuration**:
 
@@ -255,7 +246,6 @@ Using the `W` `A` `S` and `D` keys you can move them around in the direction you
 
 **Permissions**:
 - *`allow.ride.elder_guardian`* - Allows players to ride elder guardians
-- *`allow.teleport.elder_guardian`* - Allows players to teleport with elder guardians
 
 **Configuration**:
 
@@ -281,7 +271,6 @@ If no keys are pressed the dragon will hover in the air.
 
 **Permissions**:
 - *`allow.ride.ender_dragon`* - Allows players to ride ender dragons
-- *`allow.teleport.ender_dragon`* - Allows players to teleport with ender dragons
 
 **Configuration**:
 
@@ -308,7 +297,6 @@ Use the `teleport-on-damage` setting to toggle whether the enderman will telepor
 **Permissions**:
 - *`allow.ride.enderman`* - Allows players to ride endermen
 - *`allow.special.enderman`* - Allows players to make endermen pick up and place blocks
-- *`allow.teleport.enderman`* - Allows players to teleport with endermen
 
 **Configuration**:
 
@@ -333,7 +321,6 @@ Pressing the `spacebar` key will cause them to jump if they are on the ground. Y
 
 **Permissions**:
 - *`allow.ride.endermite`* - Allows players to ride endermites
-- *`allow.teleport.endermite`* - Allows players to teleport with endermites
 
 **Configuration**:
 
@@ -359,7 +346,6 @@ Mouse `right-click` will cause the evoker to cast the fangs spell in a circle ar
 **Permissions**:
 - *`allow.ride.evoker`* - Allows players to ride evokers
 - *`allow.special.evoker`* - Allows players to make evokers cast fangs spell
-- *`allow.teleport.evoker`* - Allows players to teleport with evokers
 
 **Configuration**:
 
@@ -386,7 +372,6 @@ Pressing `spacebar` makes the ghast shoot a fireball in the direction you are lo
 **Permissions**:
 - *`allow.ride.ghast`* - Allows players to ride ghasts
 - *`allow.shoot.ghast`* - Allows players to make ghasts shoot fireballs
-- *`allow.teleport.ghast`* - Allows players to teleport with ghasts
 
 **Configuration**:
 
@@ -409,7 +394,6 @@ https://minecraft.gamepedia.com/Biome#Biome_IDs
 
 **Permissions**:
 - *`allow.ride.giant`* - Allows players to ride giants
-- *`allow.teleport.giants`* - Allows players to teleport with giants
 
 **Configuration**:
 
@@ -440,7 +424,6 @@ Guardian text...
 
 **Permissions**:
 - *`allow.ride.guardian`* - Allows players to ride guardians
-- *`allow.teleport.guardian`* - Allows players to teleport with guardians
 
 **Configuration**:
 
@@ -456,7 +439,6 @@ Husk text...
 
 **Permissions**:
 - *`allow.ride.husk`* - Allows players to ride husk zombies
-- *`allow.teleport.husk`* - Allows players to teleport with husk zombies
 
 **Configuration**:
 
@@ -475,7 +457,6 @@ https://minecraft.gamepedia.com/Biome#Biome_IDs
 
 **Permissions**:
 - *`allow.ride.illusioner`* - Allows players to ride illusioners
-- *`allow.teleport.illusioner`* - Allows players to teleport with illusioners
 
 **Configuration**:
 
@@ -501,7 +482,6 @@ Iron golem text...
 
 **Permissions**:
 - *`allow.ride.iron_golem`* - Allows players to ride iron golems
-- *`allow.teleport.iron_golem`* - Allows players to teleport with iron golems
 
 **Configuration**:
 
@@ -518,7 +498,6 @@ Llama text...
 
 **Permissions**:
 - *`allow.ride.llama`* - Allows players to ride llamas
-- *`allow.teleport.llama`* - Allows players to teleport with llamas
 
 **Configuration**:
 
@@ -536,7 +515,6 @@ Magma cube text...
 
 **Permissions**:
 - *`allow.ride.magma_cube`* - Allows players to ride magma cubes
-- *`allow.teleport.magma_cube`* - Allows players to teleport with magma cubes
 
 **Configuration**:
 
@@ -552,7 +530,6 @@ Mooshroom text...
 
 **Permissions**:
 - *`allow.ride.mooshroom`* - Allows players to ride mooshrooms
-- *`allow.teleport.mooshrooms`* - Allows players to teleport with mooshrooms
 
 **Configuration**:
 
@@ -569,7 +546,6 @@ Ocelot text...
 
 **Permissions**:
 - *`allow.ride.ocelot`* - Allows players to ride ocelots
-- *`allow.teleport.ocelot`* - Allows players to teleport with ocelots
 
 **Configuration**:
 
@@ -586,7 +562,6 @@ Parrot text...
 
 **Permissions**:
 - *`allow.ride.parrot`* - Allows players to ride parrots
-- *`allow.teleport.parrot`* - Allows players to teleport with parrots
 
 **Configuration**:
 
@@ -604,7 +579,6 @@ Pig text...
 
 **Permissions**:
 - *`allow.ride.pig`* - Allows players to ride pigs
-- *`allow.teleport.pig`* - Allows players to teleport with pigs
 
 **Configuration**:
 
@@ -623,7 +597,6 @@ Phantom text...
 **Permissions**:
 - *`allow.ride.phantom`* - Allows players to ride phantoms
 - *`allow.shoot.phantom`* - Allows players to make phantoms spit flames
-- *`allow.teleport.phantom`* - Allows players to teleport with phantoms
 
 **Configuration**:
 
@@ -643,7 +616,6 @@ Polar bear text...
 
 **Permissions**:
 - *`allow.ride.polar_bear`* - Allows players to ride polar bears
-- *`allow.teleport.polar_bear`* - Allows players to teleport with polar bears
 
 **Configuration**:
 
@@ -662,7 +634,6 @@ Pufferfish text...
 
 **Permissions**:
 - *`allow.ride.pufferfish`* - Allows players to ride pufferfish
-- *`allow.teleport.pufferfish`* - Allows players to teleport with pufferfish
 
 **Configuration**:
 
@@ -678,7 +649,6 @@ Rabbit text...
 
 **Permissions**:
 - *`allow.ride.rabbit`* - Allows players to ride rabbits
-- *`allow.teleport.rabbit`* - Allows players to teleport with rabbits
 
 **Configuration**:
 
@@ -695,7 +665,6 @@ Salmon text...
 
 **Permissions**:
 - *`allow.ride.salmon`* - Allows players to ride salmon
-- *`allow.teleport.salmon`* - Allows players to teleport with salmon
 
 **Configuration**:
 
@@ -711,7 +680,6 @@ Sheep text...
 
 **Permissions**:
 - *`allow.ride.sheep`* - Allows players to ride sheep
-- *`allow.teleport.sheep`* - Allows players to teleport with sheep
 
 **Configuration**:
 
@@ -729,7 +697,6 @@ Shulker text...
 **Permissions**:
 - *`allow.ride.shulker`* - Allows players to ride shulkers
 - *`allow.shoot.shulker`* - Allows players to make shulkers shoot bullets
-- *`allow.teleport.shulker`* - Allows players to teleport with shulkers
 
 **Configuration**:
 
@@ -749,7 +716,6 @@ Silverfish text...
 
 **Permissions**:
 - *`allow.ride.silverfish`* - Allows players to ride silverfish
-- *`allow.teleport.silverfish`* - Allows players to teleport with silverfish
 
 **Configuration**:
 
@@ -766,7 +732,6 @@ Skeleton text...
 
 **Permissions**:
 - *`allow.ride.skeleton`* - Allows players to ride skeletons
-- *`allow.teleport.skeleton`* - Allows players to teleport with skeletons
 
 **Configuration**:
 
@@ -782,7 +747,6 @@ Skeleton horse text...
 
 **Permissions**:
 - *`allow.ride.skeleton_horse`* - Allows players to ride skeleton horses
-- *`allow.teleport.skeleton_horse`* - Allows players to teleport with skeleton horses
 
 **Configuration**:
 
@@ -797,7 +761,6 @@ Slime text...
 
 **Permissions**:
 - *`allow.ride.slime`* - Allows players to ride slimes
-- *`allow.teleport.slimes`* - Allows players to teleport with slimes
 
 **Configuration**:
 
@@ -813,7 +776,6 @@ Snow golem text...
 
 **Permissions**:
 - *`allow.ride.snow_golem`* - Allows players to ride snow golems
-- *`allow.teleport.snow_golem`* - Allows players to teleport with snow golems
 
 **Configuration**:
 
@@ -834,7 +796,6 @@ Spider text...
 
 **Permissions**:
 - *`allow.ride.spider`* - Allows players to ride spiders
-- *`allow.teleport.spider`* - Allows players to teleport with spiders
 
 **Configuration**:
 
@@ -858,7 +819,6 @@ Looking up or down with the mouse while pressing the `W` or `S` keys will cause 
 **Permissions**:
 - *`allow.collect.squid`* - Allows players to collect squids in water buckets
 - *`allow.ride.squid`* - Allows players to ride squids
-- *`allow.teleport.squid`* - Allows players to teleport with squids
 
 **Configuration**:
 
@@ -874,7 +834,6 @@ Stray text...
 
 **Permissions**:
 - *`allow.ride.stray`* - Allows players to ride stray zombies
-- *`allow.teleport.stray`* - Allows players to teleport with stray zombies
 
 **Configuration**:
 
@@ -891,7 +850,6 @@ Tropical fish text...
 
 **Permissions**:
 - *`allow.ride.tropical_fish`* - Allows players to ride tropical fish
-- *`allow.teleport.tropical_fish`* - Allows players to teleport with tropical fish
 
 **Configuration**:
 
@@ -908,7 +866,6 @@ Turtle text...
 **Permissions**:
 - *`allow.collect.turtle`* - Allows players to collect turtles in water buckets
 - *`allow.ride.turtle`* - Allows players to ride turtles
-- *`allow.teleport.turtle`* - Allows players to teleport with turtles
 
 **Configuration**:
 
@@ -932,7 +889,6 @@ If `noclip` is set to `true` the vex will be able to fly through walls and the g
 
 **Permissions**:
 - *`allow.ride.vex`* - Allows players to ride vex
-- *`allow.teleport.vex`* - Allows players to teleport with vex
 
 **Configuration**:
 
@@ -954,7 +910,6 @@ Villager text...
 
 **Permissions**:
 - *`allow.ride.villager`* - Allows players to ride villagers
-- *`allow.teleport.villager`* - Allows players to teleport with villagers
 
 **Configuration**:
 
@@ -971,7 +926,6 @@ Vindicator text...
 
 **Permissions**:
 - *`allow.ride.vindicator`* - Allows players to ride vindicators
-- *`allow.teleport.vindicator`* - Allows players to teleport with vindicators
 
 **Configuration**:
 
@@ -988,7 +942,6 @@ Witch text...
 
 **Permissions**:
 - *`allow.ride.witch`* - Allows players to ride witches
-- *`allow.teleport.witch`* - Allows players to teleport with witches
 
 **Configuration**:
 
@@ -1006,7 +959,6 @@ Wither text...
 **Permissions**:
 - *`allow.ride.wither`* - Allows players to ride withers
 - *`allow.shoot.wither`* - Allows players to make withers shoot skulls
-- *`allow.teleport.wither`* - Allows players to teleport with withers
 
 **Configuration**:
 
@@ -1029,7 +981,6 @@ Wither skeleton text...
 
 **Permissions**:
 - *`allow.ride.wither_skeleton`* - Allows players to ride wither skeletons
-- *`allow.teleport.wither_skeleton`* - Allows players to teleport with wither skeletons
 
 **Configuration**:
 
@@ -1046,7 +997,6 @@ Wolf text...
 
 **Permissions**:
 - *`allow.ride.wolf`* - Allows players to ride wolves
-- *`allow.teleport.wolf`* - Allows players to teleport with wolves
 
 **Configuration**:
 
@@ -1063,7 +1013,6 @@ Zombie text...
 
 **Permissions**:
 - *`allow.ride.zombie`* - Allows players to ride zombies
-- *`allow.teleport.zombie`* - Allows players to teleport with zombies
 
 **Configuration**:
 
@@ -1080,7 +1029,6 @@ Zombie horse text...
 
 **Permissions**:
 - *`allow.ride.zombie_horse`* - Allows players to ride zombie horse
-- *`allow.teleport.zombie_horse`* - Allows players to teleport with zombie horses
 
 **Configuration**:
 
@@ -1095,7 +1043,6 @@ Zombie pigman text...
 
 **Permissions**:
 - *`allow.ride.zombie_pigman`* - Allows players to ride zombie pigmen
-- *`allow.teleport.zombie_pigman`* - Allows players to teleport with zombie pigmen
 
 **Configuration**:
 
@@ -1112,7 +1059,6 @@ Zombie villager text...
 
 **Permissions**:
 - *`allow.ride.zombie_villager`* - Allows players to ride zombie villagers
-- *`allow.teleport.zombie_villager`* - Allows players to teleport with zombie villagers
 
 **Configuration**:
 
