@@ -71,7 +71,7 @@ Pressing the `spacebar` key will cause them to jump if they are on the ground. Y
 
 **Configuration**:
 
-    cave-spider:
+    cave_spider:
       enabled: false     # enable cave spider as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
@@ -259,7 +259,7 @@ Using the `W` `A` `S` and `D` keys you can move them around in the direction you
 
 **Configuration**:
 
-    elder-guardian:
+    elder_guardian:
       enabled: false     # enable elder guardian as a ridable entity
       speed: 1.0         # riding speed modifier
 
@@ -285,7 +285,7 @@ If no keys are pressed the dragon will hover in the air.
 
 **Configuration**:
 
-    ender-dragon:
+    ender_dragon:
       enabled: false     # enable ender dragon as a ridable entity
       speed: 1.0         # riding speed modifier
 
@@ -505,7 +505,7 @@ Iron golem text...
 
 **Configuration**:
 
-    iron-golem:
+    iron_golem:
       enabled: false     # enable iron golem as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
@@ -540,7 +540,7 @@ Magma cube text...
 
 **Configuration**:
 
-    magma-cube:
+    magma_cube:
       enabled: false     # enable magma cube as a ridable entity
       speed: 1.0         # riding speed modifier
 
@@ -647,7 +647,7 @@ Polar bear text...
 
 **Configuration**:
 
-    polar-bear:
+    polar_bear:
       enabled: false     # enable polar bear as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
@@ -786,7 +786,7 @@ Skeleton horse text...
 
 **Configuration**:
 
-    skeleton-horse:
+    skeleton_horse:
       enabled: false     # enable skeleton horse as a ridable entity
 
 
@@ -817,7 +817,7 @@ Snow golem text...
 
 **Configuration**:
 
-    snowman:
+    snow_golem:
       enabled: false     # enable snow golem as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
@@ -895,7 +895,7 @@ Tropical fish text...
 
 **Configuration**:
 
-    tropical-fish:
+    tropical_fish:
       enabled: false     # enable tropical fish as a ridable entity
       speed: 1.0         # riding speed modifier
 
@@ -1033,7 +1033,7 @@ Wither skeleton text...
 
 **Configuration**:
 
-    wither-skeleton:
+    wither_skeleton:
       enabled: false     # enable wither skeleton as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
@@ -1084,7 +1084,7 @@ Zombie horse text...
 
 **Configuration**:
 
-    zombie-horse:
+    zombie_horse:
       enabled: false     # enable zombie horse as a ridable entity
 
 
@@ -1099,7 +1099,7 @@ Zombie pigman text...
 
 **Configuration**:
 
-    zombie-pigman:
+    zombie_pigman:
       enabled: false     # enable zombie pigman as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
@@ -1116,7 +1116,7 @@ Zombie villager text...
 
 **Configuration**:
 
-    zombie-villagers:
+    zombie_villagers:
       enabled: false     # enable zombie villager as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
