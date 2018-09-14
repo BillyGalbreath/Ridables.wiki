@@ -513,8 +513,11 @@ Llama text...
 
 Magma cube text...
 
+Holding `spacebar` will charge up the magma cube's jump height, making it jump higher.
+
 **Permissions**:
 - *`allow.ride.magma_cube`* - Allows players to ride magma cubes
+- *`allow.special.magma_cube`* - Allows players to charge up magma cube's jump height
 
 **Configuration**:
 
