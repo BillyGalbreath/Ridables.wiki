@@ -759,8 +759,11 @@ Skeleton horse text...
 
 Slime text...
 
+Holding `spacebar` will charge up the slime's jump height, making it jump higher.
+
 **Permissions**:
 - *`allow.ride.slime`* - Allows players to ride slimes
+- *`allow.special.slime`* - Allows players to charge up slime's jump height
 
 **Configuration**:
 
