@@ -822,9 +822,12 @@ Using the `W` `A` `S` and `D` keys you can move them around in the direction you
 
 Looking up or down with the mouse while pressing the `W` or `S` keys will cause the squid to swim up or down.
 
+Pressing `spacebar` makes the squid squirt ink. You can edit the cooldown for this special ability with the `squid.ink-cooldown` setting.
+
 **Permissions**:
 - *`allow.collect.squid`* - Allows players to collect squids in water buckets
 - *`allow.ride.squid`* - Allows players to ride squids
+- *`allow.special.squid`* - Allows players to make squids squirt ink
 
 **Configuration**:
 
