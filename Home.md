@@ -18,11 +18,11 @@ PPS: For the love of all that is good, **never ever EVER** reload the plugin wit
 # Movement/Controls:
 ![Keyboard/Mouse Keybinds](https://github.com/BillyGalbreath/Ridables/blob/master/img/keyboard.png?raw=true)
 
-* WASD - movement keys (forward, strafe left, strafe right, backwards)
-* Spacebar - jump (or special action on some mobs)
-* Mouse Click - special action
+* `W` `A` `S` `D` - movement keys (forward, strafe left, strafe right, backwards)
+* `Spacebar` - jump (or special action on some mobs)
+* `Mouse Click` - special action
 
-To get on a mob (to ride it) simply right click the mob. May require a saddle in hand if configured.
+To ride a mob simply right click it. May require a saddle in hand if configured.
 
 
 # Select a Mob to learn more details about it
