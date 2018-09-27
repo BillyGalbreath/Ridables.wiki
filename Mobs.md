@@ -951,6 +951,7 @@ Witch text...
 
 **Permissions**:
 - *`allow.ride.witch`* - Allows players to ride witches
+- *`allow.shoot.witch`* - Allows players to make witches throw potions
 
 **Configuration**:
 
@@ -958,6 +959,10 @@ Witch text...
       enabled: false     # enable witch as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      shoot:
+        cooldown: 40     # ticks to wait between shooting
+        speed: 1.0       # projectile speed
+        potion: "harming" # for complete list of available potion names see https://minecraft.gamepedia.com/Potion#Item_data
 
 
 # Wither
