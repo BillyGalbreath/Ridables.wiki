@@ -19,6 +19,7 @@ Releasing `spacebar` makes them slowly fall back to the ground. You can adjust t
       speed: 1.0         # riding speed modifier
       vertical: 1.0      # vertical boost when pressing spacebar
       gravity: 0.04      # amount of gravity while not pressing spacebar
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Blaze
@@ -45,6 +46,7 @@ Using the mouse to `left click` or `right click` will make the blaze shoot a fir
       speed: 1.0         # riding speed modifier
       vertical: 0.5      # vertical boost when pressing spacebar
       gravity: 0.04      # amount of gravity while not in motion
+      ride-in-water: true # allow mob to be ridden in water
       shoot:
         cooldown: 20     # ticks to wait between shooting
         speed: 1.0       # projectile speed
@@ -72,6 +74,7 @@ Pressing the `spacebar` key will cause them to jump if they are on the ground. Y
       enabled: false     # enable cave spider as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      ride-in-water: true # allow mob to be ridden in water
       climb-walls: true  # enable climbing walls
       climb-speed: 1.0   # speed of vertical climb
 
@@ -96,6 +99,8 @@ Chickens will not take fall damage, as they will always float down towards the g
       enabled: false     # enable chicken as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Cod Fish
@@ -132,6 +137,8 @@ Pressing the `spacebar` key will cause them to jump if they are on the ground. Y
       enabled: false     # enable cow as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Creeper
@@ -159,6 +166,8 @@ If `explosion.damage` is set below `0.0` the normal amount of vanilla explosion 
       enabled: false     # enable creeper as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
       explosion:
         damage: 5.0      # damage per hit (1 heart = 2.0 damage)
         grief: true      # whether ghast fireballs can damage the blocks in the world
@@ -229,6 +238,8 @@ Tridents that are thrown from a drowned while it is being ridden **cannot** be p
       enabled: false     # enable drowned as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 1.0   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
       shoot:
         cooldown: 20     # ticks to wait between shooting
         speed: 1.0       # projectile speed
@@ -304,6 +315,8 @@ Use the `teleport-on-damage` setting to toggle whether the enderman will telepor
       enabled: false     # enable enderman as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 1.0   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
       when-wet:          # Wet meaning in water or rain
         damage: true     # Damage the enderman
         eject: true      # Eject the rider
@@ -328,6 +341,8 @@ Pressing the `spacebar` key will cause them to jump if they are on the ground. Y
       enabled: false     # enable endermite as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Evoker
@@ -353,6 +368,8 @@ Mouse `right-click` will cause the evoker to cast the fangs spell in a circle ar
       enabled: false     # enable evoker as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
       spell:
         cooldown: 40     # ticks to wait between casting
         damage: 6.0      # damage per hit (1 heart = 2.0 damage)
@@ -378,6 +395,7 @@ Pressing `spacebar` makes the ghast shoot a fireball in the direction you are lo
     ghast:
       enabled: false     # enable ghast as a ridable entity
       speed: 1.0         # riding speed modifier
+      ride-in-water: true # allow mob to be ridden in water
       shoot:
         cooldown: 20     # ticks to wait between shooting
         speed: 1.0       # projectile speed
@@ -401,6 +419,8 @@ https://minecraft.gamepedia.com/Biome#Biome_IDs
       enabled: false     # enable giant as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
       ai:
         enabled: true    # Enable AI in giants
         health: 100      # Max health of giants
@@ -446,6 +466,8 @@ Husk text...
       enabled: false     # enable husk as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Illusioner
@@ -464,6 +486,8 @@ https://minecraft.gamepedia.com/Biome#Biome_IDs
       enabled: false     # enable illusioner as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
       spawn:
         natural: false   # spawn naturally in world
         max-light: 8         # maximum light level creature can spawn in
@@ -489,6 +513,8 @@ Iron golem text...
       enabled: false     # enable iron golem as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Llama
@@ -505,6 +531,8 @@ Llama text...
       enabled: false     # enable llama as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 1.0   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
       caravan: true      # create caravan while riding llama
 
 
@@ -524,6 +552,7 @@ Holding `spacebar` will charge up the magma cube's jump height, making it jump h
     magma_cube:
       enabled: false     # enable magma cube as a ridable entity
       speed: 1.0         # riding speed modifier
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Mooshroom
@@ -540,6 +569,8 @@ Mooshroom text...
       enabled: false     # enable mooshroom as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Ocelot
@@ -556,6 +587,8 @@ Ocelot text...
       enabled: false     # enable ocelot as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Parrot
@@ -573,6 +606,7 @@ Parrot text...
       speed: 1.0         # riding speed modifier
       vertical: 1.0      # vertical boost when pressing spacebar
       gravity: 0.04      # amount of gravity while not in motion
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Pig
@@ -589,6 +623,8 @@ Pig text...
       enabled: false     # enable pig as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.5   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
       saddle-back: true  # Get your saddle back by shift clicking the pig
 
 
@@ -607,6 +643,7 @@ Phantom text...
       enabled: false     # enable phantom as a ridable entity
       speed: 1.0         # riding speed modifier
       gravity: 0.05      # amount of gravity while not in motion
+      ride-in-water: false # allow mob to be ridden in water
       fall-damage: true  # damage if fall too quickly
       burn-in-sun: true  # burn in sunlight
       shoot-damage: 1.0  # damage per hit (1 heart = 2.0 damage)
@@ -626,7 +663,8 @@ Polar bear text...
       enabled: false     # enable polar bear as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
-      step-height: 0.6   # block height of step
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
       stand: true        # make polar bear stand and roar with spacebar
 
 
@@ -659,6 +697,7 @@ Rabbit text...
       enabled: false     # enable rabbit as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Salmon
@@ -690,6 +729,8 @@ Sheep text...
       enabled: false     # enable sheep as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Shulker
@@ -726,6 +767,8 @@ Silverfish text...
       enabled: false     # enable silverfish as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Skeleton
@@ -742,6 +785,8 @@ Skeleton text...
       enabled: false     # enable skeleton as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 # Skeleton horse
 <img alt="Minecraft Skeleton Horse" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/thumb/d/de/Skeleton_Horse.png/200px-Skeleton_Horse.png?version=2de04dfea189102e515f7e0e22131f1e" height=110 align=right>
@@ -755,6 +800,8 @@ Skeleton horse text...
 
     skeleton_horse:
       enabled: false     # enable skeleton horse as a ridable entity
+      step-height: 1.0   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Slime
@@ -773,6 +820,7 @@ Holding `spacebar` will charge up the slime's jump height, making it jump higher
     slime:
       enabled: false     # enable slime as a ridable entity
       speed: 1.0         # riding speed modifier
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Snow Golem
@@ -789,6 +837,7 @@ Snow golem text...
       enabled: false     # enable snow golem as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
       damage:
         when-hot: true   # snowman takes damage when wet (rain/water)
         when-wet: true   # snowman takes damage when too hot (hot biomes)
@@ -809,6 +858,7 @@ Spider text...
       enabled: false     # enable spider as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      ride-in-water: true # allow mob to be ridden in water
       climb-walls: true  # enable climbing walls
       climb-speed: 1.0   # speed of vertical climb
 
@@ -834,6 +884,7 @@ Pressing `spacebar` makes the squid squirt ink. You can edit the cooldown for th
     squid:
       enabled: false     # enable squid as a ridable entity
       speed: 1.0         # riding speed modifier
+      ink-cooldown: 40   # how many ticks for squirt ink cooldown
 
 
 # Stray
@@ -850,6 +901,8 @@ Stray text...
       enabled: false     # enable stray as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Tropical Fish
@@ -883,6 +936,7 @@ Turtle text...
       speed:
         on-land: 1.0     # riding speed modifier on land
         in-water: 1.0    # riding speed modifier in water
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
 
 
 # Vex
@@ -905,6 +959,7 @@ If `noclip` is set to `true` the vex will be able to fly through walls and the g
       enabled: false     # enable vex as a ridable entity
       speed: 1.0         # riding speed modifier
       noclip: false      # set to true to allow clipping through walls
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Villager
@@ -926,6 +981,8 @@ Villager text...
       enabled: false     # enable villager as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Vindicator
@@ -942,6 +999,8 @@ Vindicator text...
       enabled: false     # enable vindicator as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Witch
@@ -959,6 +1018,8 @@ Witch text...
       enabled: false     # enable witch as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
       shoot:
         cooldown: 40     # ticks to wait between shooting
         speed: 1.0       # projectile speed
@@ -979,6 +1040,7 @@ Wither text...
     wither:
       enabled: false     # enable wither as a ridable entity
       speed: 1.0         # riding speed modifier
+      ride-in-water: true # allow mob to be ridden in water
       shoot:
         cooldown: 20     # ticks to wait between shooting
         speed: 1.0       # projectile speed
@@ -1002,6 +1064,8 @@ Wither skeleton text...
       enabled: false     # enable wither skeleton as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Wolf
@@ -1018,6 +1082,8 @@ Wolf text...
       enabled: false     # enable wolf as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Zombie
@@ -1034,6 +1100,8 @@ Zombie text...
       enabled: false     # enable zombie as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Zombie Horse
@@ -1048,6 +1116,8 @@ Zombie horse text...
 
     zombie_horse:
       enabled: false     # enable zombie horse as a ridable entity
+      step-height: 1.0   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Zombie Pigman
@@ -1064,6 +1134,8 @@ Zombie pigman text...
       enabled: false     # enable zombie pigman as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
 
 
 # Zombie Villager
@@ -1080,3 +1152,5 @@ Zombie villager text...
       enabled: false     # enable zombie villager as a ridable entity
       speed: 1.0         # riding speed modifier
       jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
+      ride-in-water: true # allow mob to be ridden in water
