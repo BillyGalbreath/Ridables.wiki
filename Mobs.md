@@ -98,7 +98,7 @@ Chickens will not take fall damage, as they will always float down towards the g
     chicken:
       enabled: false     # enable chicken as a ridable entity
       speed: 1.0         # riding speed modifier
-      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      jump-power: 0.5    # jumping power
       step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
       ride-in-water: true # allow mob to be ridden in water
 
@@ -512,7 +512,7 @@ Iron golem text...
     iron_golem:
       enabled: false     # enable iron golem as a ridable entity
       speed: 1.0         # riding speed modifier
-      jump-power: 0.5    # jumping power (keep in mind they take fall damage)
+      jump-power: 0.5    # jumping power
       step-height: 0.6   # block height of step (1.0 means they can walk up 1 block like horses)
       ride-in-water: true # allow mob to be ridden in water
 
