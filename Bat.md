@@ -15,17 +15,18 @@ Pressing `spacebar` flies upward. Releasing `spacebar` slowly falls back to the 
 
 ```
 base-speed: 0.7
-ride-speed: 1.0
 max-health: 6.0
-vertical: 1.0
-gravity: 0.04
-ride-in-water: true
+riding:
+  speed: 1.0
+  vertical: 1.0
+  gravity: 0.04
+  ride-in-water: true
 ```
 
 
 * `base-speed` - The base speed of the mob. This includes both AI and riding speeds.
-* `ride-speed` - Modifier to adjust speed when the mob is ridden. (*`base-speed`* × *`ride-speed`* = actual riding speed)
 * `max-health` - Maximum amount of health for the mob.
-* `vertical` - Speed up upward motion when being ridden and `spacebar` key is pressed.
-* `gravity` - Speed of downward motion when being ridden and `spacebar` key is *not* pressed.
-* `ride-in-water` - When the mob can be ridden in water. False will eject the player when the mob goes into water.
+* `riding.speed` - Modifier to adjust speed when the mob is ridden. (*`base-speed`* × *`riding.speed`* = actual riding speed)
+* `riding.vertical` - Speed up upward motion when being ridden and `spacebar` key is pressed.
+* `riding.gravity` - Speed of downward motion when being ridden and `spacebar` key is *not* pressed.
+* `riding.ride-in-water` - When the mob can be ridden in water. False will eject the player when the mob goes into water.
