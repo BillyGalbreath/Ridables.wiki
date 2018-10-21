@@ -18,24 +18,26 @@ Mouse `left click` or `right click` shoots a fireball in the direction the rider
 
 ```
 base-speed: 0.23
-ride-speed: 1.0
 max-health: 20.0
-vertical: 0.5
-gravity: 0.04
-ride-in-water: true
 ai:
   melee-damage: 6.0
-  fireball-speed: 1.0
-  fireball-damage: 6.0
-  fireball-explosion-damage: 17.0
-  fireball-grief: true
   follow-range: 48
-shoot:
-  cooldown: 20
-  fireball-speed: 1.0
-  fireball-damage: 5.0
-  fireball-explosion-damage: 10.0
-  fireball-grief: true
+  shoot:
+    speed: 1.0
+    impact-damage: 6.0
+    explosion-damage: 17.0
+    grief: true
+riding:
+  speed: 1.0
+  vertical: 0.5
+  gravity: 0.04
+  ride-in-water: true
+  shoot:
+    cooldown: 20
+    speed: 1.0
+    impact-damage: 5.0
+    explosion-damage: 10.0
+    grief: true
 ```
 
 * `base-speed` - The base speed of the mob. This includes both AI and riding speeds.
