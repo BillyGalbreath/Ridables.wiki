@@ -21,6 +21,7 @@ ai:
   follow-range: 16.0
 riding:
   speed: 1.0
+  jump-power: 0.5
   ride-in-water: true
   climb-walls: true
   climb-speed: 1.0
@@ -28,9 +29,10 @@ riding:
 
 * `base-speed` - The base speed of the mob. This includes both AI and riding speeds.
 * `max-health` - Maximum amount of health for the mob.
-* `ai.melee-damage` - Amount of damage when AI does melee attack
-* `ai.follow-range` - Distance (in blocks) AI can focus on an attack target
+* `ai.melee-damage` - Amount of damage when AI does melee attack.
+* `ai.follow-range` - Distance (in blocks) AI can focus on an attack target.
 * `riding.speed` - Modifier to adjust speed when the mob is ridden. (*`base-speed`* × *`riding.speed`* = actual riding speed)
 * `riding.ride-in-water` - When the mob can be ridden in water. False will eject the player when the mob goes into water.
-* `riding.climb-walls` - Enable to disable ability to climb walls when ridden
+* `riding.jump-power` - Jumping power when ridden. (keep in mind they take fall damage)
+* `riding.climb-walls` - Enable to disable ability to climb walls when ridden.
 * `riding.climb-speed` - Vertical speed for wall climbing. Does not effect AI wall climbing.
