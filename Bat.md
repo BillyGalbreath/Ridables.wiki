@@ -1,3 +1,5 @@
+<img alt="Minecraft Bat" src="https://d1u5p3l4wpay3k.cloudfront.net/minecraft_gamepedia/0/09/Bat.gif" height=100 align=right>
+
 Bats are a flying mob type.
 
 ### Controls:
