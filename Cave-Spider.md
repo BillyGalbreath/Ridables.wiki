@@ -8,8 +8,6 @@ Cave spiders are a hostile mob type that can climb up walls.
 
 Pressing `spacebar` key will jump if on the ground.
 
-Mouse `left click` or `right click` shoots a fireball in the direction the rider is looking.
-
 ### Permissions:
 - *`allow.ride.cave_spider`* - Allows players to ride cave spiders
 
