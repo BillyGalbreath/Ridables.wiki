@@ -1,0 +1,29 @@
+Bats are a flying mob type.
+
+### Controls:
+
+`W` `A` `S` `D` keys moves in the direction you want to move.
+
+Pressing `spacebar` flies upward. Releasing `spacebar` slowly falls back to the ground.
+
+### Permissions:
+`allow.ride.bat` - Allows players to ride bats
+
+### Settings:
+
+```
+base-speed: 0.7
+ride-speed: 1.0
+max-health: 6.0
+vertical: 1.0
+gravity: 0.04
+ride-in-water: true
+```
+
+
+* `base-speed` - The base speed of the mob. This includes both AI and riding speeds.
+* `ride-speed` - Modifier to adjust speed when the mob is ridden. (base-speed x ride-speed = actual riding speed)
+* `max-health` - Maximum amount of health for the mob.
+* `vertical` - Speed up upward motion when being ridden and `spacebar` key is pressed.
+* `gravity` - Speed of downward motion when being ridden and `spacebar` key is *not* pressed.
+* `ride-in-water` - When the mob can be ridden in water. False will eject the player when the mob goes into water.
