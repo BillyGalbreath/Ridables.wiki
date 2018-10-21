@@ -9,7 +9,7 @@ Bats are a flying mob type.
 Pressing `spacebar` flies upward. Releasing `spacebar` slowly falls back to the ground.
 
 ### Permissions:
-`allow.ride.bat` - Allows players to ride bats
+- *`allow.ride.bat`* - Allows players to ride bats
 
 ### Settings:
 
