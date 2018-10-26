@@ -26,6 +26,7 @@ ai:
     speed: 1.0
     impact-damage: 6.0
     explosion-damage: 17.0
+    explosion-fire: true
     grief: true
 riding:
   speed: 1.0
@@ -37,6 +38,7 @@ riding:
     speed: 1.0
     impact-damage: 5.0
     explosion-damage: 10.0
+    explosion-fire: false
     grief: true
 ```
 
@@ -47,6 +49,7 @@ riding:
 * `ai.shoot.speed` - Speed of fireball when shot by AI
 * `ai.shoot.impact-damage` - Damage from direct impact of fireball when shot by AI
 * `ai.shoot.explosion-damage` - Damage from explosion of fireball when shot by AI
+* `ai.shoot.explosion-fire` - Whether explosions cause fires in the world when shot by AI
 * `ai.shoot.grief` - Whether fireballs shot by AI can cause block damage in the world
 * `riding.speed` - Modifier to adjust speed when the mob is ridden. (*`base-speed`* × *`riding.speed`* = actual riding speed)
 * `riding.vertical` - Speed up upward motion when being ridden and `spacebar` key is pressed.
@@ -56,4 +59,5 @@ riding:
 * `riding.shoot.speed` - Speed of fireball when shot by player
 * `riding.shoot.impact-damage` - Damage from direct impact of fireball when shot by player
 * `riding.shoot.explosion-damage` - Damage from explosion of fireball when shot by player
+* `riding.shoot.explosion-fire` - Whether explosions cause fires in the world when shot by player
 * `riding.shoot.grief` - Whether fireballs shot by player can cause block damage in the world
