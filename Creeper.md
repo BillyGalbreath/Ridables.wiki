@@ -10,7 +10,10 @@ Pressing `spacebar` key **while in motion** will jump if on the ground while mov
 
 Pressing `spacebar` key **while _not_ in motion** will ignite the creeper's fuse. Moving will defuse the creeper.
 
+Holding `spacebar` key **while _not_ in motion** will charge the power state toggle, toggling between a charged creeper or not.
+
 ### Permissions:
+- *`allow.powered.creeper`* - Allows players to toggle creeper power state (charged creeper toggle)
 - *`allow.ride.creeper`* - Allows players to ride creepers
 - *`allow.special.creeper`* - Allows players to ignite creepers
 
