@@ -16,8 +16,13 @@ base-speed: 0.7
 max-health: 3.0
 riding:
   speed: 1.0
+  saddle:
+    require: false
+    consume: false
 ```
 
 * `base-speed` - The base speed of the mob. This includes both AI and riding speeds.
 * `max-health` - Maximum amount of health for the mob.
 * `riding.speed` - Modifier to adjust speed when the mob is ridden. (*`base-speed`* × *`riding.speed`* = actual riding speed)
+* `riding.saddle.require` - Requires saddle in hand to ride
+* `riding.saddle.consume` - Consumes saddle in hand
