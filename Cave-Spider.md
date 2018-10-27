@@ -25,6 +25,9 @@ riding:
   ride-in-water: true
   climb-walls: true
   climb-speed: 1.0
+  saddle:
+    require: false
+    consume: false
 ```
 
 * `base-speed` - The base speed of the mob. This includes both AI and riding speeds.
@@ -36,3 +39,5 @@ riding:
 * `riding.jump-power` - Jumping power when ridden. (keep in mind they take fall damage)
 * `riding.climb-walls` - Enable to disable ability to climb walls when ridden.
 * `riding.climb-speed` - Vertical speed for wall climbing. Does not effect AI wall climbing.
+* `riding.saddle.require` - Requires saddle in hand to ride
+* `riding.saddle.consume` - Consumes saddle in hand
