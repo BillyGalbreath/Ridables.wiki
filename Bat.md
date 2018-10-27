@@ -21,6 +21,9 @@ riding:
   vertical: 1.0
   gravity: 0.04
   ride-in-water: true
+  saddle:
+    require: false
+    consume: false
 ```
 
 
@@ -30,3 +33,5 @@ riding:
 * `riding.vertical` - Speed up upward motion when being ridden and `spacebar` key is pressed.
 * `riding.gravity` - Speed of downward motion when being ridden and `spacebar` key is *not* pressed.
 * `riding.ride-in-water` - When the mob can be ridden in water. False will eject the player when the mob goes into water.
+* `riding.saddle.require` - Requires saddle in hand to ride
+* `riding.saddle.consume` - Consumes saddle in hand
