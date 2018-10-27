@@ -33,6 +33,9 @@ riding:
   vertical: 0.5
   gravity: 0.04
   ride-in-water: true
+  saddle:
+    require: false
+    consume: false
   shoot:
     cooldown: 20
     speed: 1.0
@@ -55,6 +58,8 @@ riding:
 * `riding.vertical` - Speed up upward motion when being ridden and `spacebar` key is pressed.
 * `riding.gravity` - Speed of downward motion when being ridden and `spacebar` key is *not* pressed.
 * `riding.ride-in-water` - When the mob can be ridden in water. False will eject the player when the mob goes into water.
+* `riding.saddle.require` - Requires saddle in hand to ride
+* `riding.saddle.consume` - Consumes saddle in hand
 * `riding.shoot.cooldown` - Ticks to wait between player shooting fireballs
 * `riding.shoot.speed` - Speed of fireball when shot by player
 * `riding.shoot.impact-damage` - Damage from direct impact of fireball when shot by player
